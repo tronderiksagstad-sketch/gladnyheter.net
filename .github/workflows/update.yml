@@ -1,0 +1,64 @@
+name: Oppdater Gladnyheter
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # hver time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: gladnyheter
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Hent og velg ut saker
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # utelat for ren nøkkelordmodus
+        run: node scripts/fetch.mjs
+
+      - name: Bygg siden
+        run: node scripts/build.mjs
+
+      - name: Lagre data i repoet
+        run: |
+          git config user.name "gladnyheter-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Oppdater gladnyheter"
+          git push
+
+      - name: Varsle meg om nye saker
+        if: hashFiles('data/new-items.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s data/new-items.md ]; then
+            gh issue create --title "Nye gladnyheter $(date +'%d.%m kl. %H')" \
+              --body "$(cat data/new-items.md)
+
+          Vil du fjerne en sak: legg lenken eller en del av tittelen i \`data/blocklist.json\`. Siden oppdateres neste time." \
+              --label gladnyheter 2>/dev/null || gh issue create --title "Nye gladnyheter $(date +'%d.%m kl. %H')" --body "$(cat data/new-items.md)"
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4
