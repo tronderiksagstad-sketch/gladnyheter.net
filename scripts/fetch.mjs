@@ -131,6 +131,7 @@ for (const it of all) {
 
 let candidates = [];
 let mode = 'nøkkelord';
+let aiError = null;
 if (AI_KEY) {
   mode = 'AI';
   // Hard forhåndsfilter (billig): politikk og tydelig negative saker sendes aldri til AI. Kun nye saker vurderes.
@@ -151,6 +152,7 @@ if (AI_KEY) {
   } catch (e) {
     console.warn('! AI feilet, bruker nøkkelord:', e.message);
     mode = 'nøkkelord (AI feilet)';
+    aiError = String(e.message).slice(0, 300);
     candidates = [];
   }
 }
@@ -181,7 +183,7 @@ const fresh = kept.filter((it) => !known.has(urlKey(it.url)));
 for (const [k, t] of Object.entries(seenStore)) if (new Date(t).getTime() < cutoff) delete seenStore[k];
 
 await mkdir(path.join(root, 'data'), { recursive: true });
-await writeFile(path.join(root, 'data/news.json'), JSON.stringify({ generated: new Date().toISOString(), mode, scanned: pool.length, items: merged.slice(0, 150) }, null, 1));
+await writeFile(path.join(root, 'data/news.json'), JSON.stringify({ generated: new Date().toISOString(), mode, aiError, scanned: pool.length, items: merged.slice(0, 150) }, null, 1));
 await writeFile(path.join(root, 'data/seen.json'), JSON.stringify(seenStore));
 await writeFile(path.join(root, 'data/new-items.md'), fresh.map((i) => `- **${i.title}** (${i.region ? i.source + ' ' + i.region : i.source}, ${i.category})\n  ${i.url}`).join('\n'));
 console.log(`Modus: ${mode}. Skannet ${pool.length}, ${candidates.length} treff, ${kept.length} uten betalingsmur, ${fresh.length} nye.`);
