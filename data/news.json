@@ -1,8 +1,49 @@
 {
- "generated": "2026-12-11T17:13:25.532Z",
+ "generated": "2026-12-12T07:45:21.914Z",
  "mode": "nøkkelord (AI feilet)",
- "scanned": 418,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwTbzUX8N4jmR9WPUxWB\"}",
+ "scanned": 416,
  "items": [
+  {
+   "title": "Gåvepapir skapar trøbbel for gjenvinninga",
+   "summary": "Innpakningspapir kan innehalde store mengder leire, farge og glitter. Feilsortering i jula skapar trøbbel for dei som skal gi bosset vårt nytt liv.",
+   "url": "https://www.nrk.no/artikkel/gavepapir-skapar-trobbel-for-gjenvinninga-1534889",
+   "image": "https://gfx.nrk.no/NqH7G5NNPCdZohwRKTYjOg1_D7l-lQGLSEcdV-WP2Qeg.jpg",
+   "tags": [
+    "Avfallshåndtering",
+    "Jul",
+    "Søppel",
+    "Gjenbruk",
+    "Julehandel",
+    "Miljøvern",
+    "Vestland"
+   ],
+   "published": "2026-12-12T07:19:22.000Z",
+   "source": "NRK",
+   "region": "Vestland",
+   "category": "Lokalt",
+   "points": 3,
+   "matched": [
+    "gåve",
+    "nytt "
+   ]
+  },
+  {
+   "title": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
+   "summary": "Det meste gikk galt for de norske kvinnene i lagsprinten fredag. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for seier.",
+   "url": "https://www.nrk.no/sport/klaebo-suveren-i-davos-_-norsk-komet-forbannet-etter-fall-1.18096166",
+   "image": "https://gfx.nrk.no/xxmjxIE2cl8x9Tiov6cPCQIXoNlpmHjUUjyQ8yMYOVqw.jpg",
+   "tags": [],
+   "published": "2026-12-11T17:20:07.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 3,
+   "matched": [
+    "jubl",
+    "seier"
+   ]
+  },
   {
    "title": "Norge videre til lagsprint-finalene – kvinnene vant sin kvalifisering",
    "summary": "Norges to lag leverte en strålende prolog i fredagens lagsprint i lagsprinten i verdenscupen. I snøværet i Davos gikk de norske løperne videre til finalen i både på herre- og kvinnesiden.\r\nFørst var kvinnene i gang, der Norge vant med Kristin Ausgulen Fosnæs og Milla Grosberghaugen Andreassen på førstelaget.\r\nEn liten halvtime senere var herrene på plass på startstreken. Der endte Norge på en syvendeplass. \r\nJohannes Høstflot Klæbo og Lars Heggen ledet Norges førstelaget.\r\nPå herresiden var det Tyskland som vant prologen. Sverige endte på 13. plass.\r\nDe 15 beste nasjonene går videre til finalen som starter klokka 18.00 for kvinnene og 18.30 for herrene fredag.\r\nLagsprint prolog fungerer som en individuell kvalifisering, der førsteløperen og andreløperen på hvert sitt lag går én runde (etappe) hver på egen hånd, og så legges de to tidene sammen.",
@@ -20,6 +61,29 @@
    "matched": [
     "strålende",
     "vant"
+   ]
+  },
+  {
+   "title": "VM-helten hedret på hjemmebane: – Et enestående forbilde",
+   "summary": "Han har blitt kalt «Hele Norges Patrick Berg». Nå blir han hedret som Årets Nordlending 2026.",
+   "url": "https://www.nrk.no/artikkel/vm-helten-hedret-pa-hjemmebane-et-enestaende-forbilde-1535703",
+   "image": "https://gfx.nrk.no/CHoBL1RI3YoMq9l-qQVFRgi_ZZH2GcLtRj0bucqy-lAQ.jpg",
+   "tags": [
+    "Bodø/Glimt",
+    "Fotball",
+    "Fotballandslaget",
+    "Fotball-VM",
+    "Idrett",
+    "Nordland",
+    "Bodø"
+   ],
+   "published": "2026-12-11T14:04:03.000Z",
+   "source": "NRK",
+   "region": "Nordland",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "hedret"
    ]
   },
   {
