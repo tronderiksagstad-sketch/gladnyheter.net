@@ -1,9 +1,169 @@
 {
- "generated": "2026-12-13T13:31:11.531Z",
+ "generated": "2026-12-14T05:07:32.649Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChyonSihffDFG2uSXGAFc\"}",
- "scanned": 400,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci13BgwNe6GX3S7jG4UJk\"}",
+ "scanned": 389,
  "items": [
+  {
+   "title": "I snart 40 år har Marthe og Truls skapt skiglede i Bymarka",
+   "summary": "Med hjemmesnekrede hytter, løyper og utlån av skiutstyr har ekteparet gjort Gråkallen til et sted der tusenvis av barn får leke på ski.",
+   "url": "https://www.nrk.no/artikkel/i-snart-40-ar-har-marthe-og-truls-skapt-skiglede-i-bymarka-1535600",
+   "image": "https://gfx.nrk.no/b3VoFy3B60m4yxBNcP6PpAZkK02hfP2Fvz0JVJ9F4JUg.jpg",
+   "tags": [
+    "Frivillighet",
+    "Dugnad",
+    "Friluftsliv",
+    "Barn",
+    "Fritidsaktiviteter",
+    "Langrenn",
+    "Eldre",
+    "Hyggelige historier",
+    "Trondheim"
+   ],
+   "published": "2026-12-14T04:20:55.000Z",
+   "source": "NRK",
+   "region": "Trøndelag",
+   "category": "Lokalt",
+   "points": 3,
+   "matched": [
+    "dugnad",
+    "frivillig"
+   ]
+  },
+  {
+   "title": "Vil ha svar på 70 år gammel viking-gåte på Cuba",
+   "summary": "Forskere leter etter et vikingskip som kan endre historien. Lykkes de, vil det være en sensasjon.",
+   "url": "https://www.tv2.no/a/19526249",
+   "image": "https://www.cdn.tv2.no/images/?imageId=19526928&panoy=12&panox=0&panow=100&panoh=86.33&heightw=100&heighth=86.33&heighty=12&heightx=0&width=480",
+   "tags": [
+    "Nyheter",
+    "utenriks",
+    "nyheter"
+   ],
+   "published": "2026-12-13T23:59:48.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 3,
+   "matched": [
+    "sensasjon",
+    "lykke"
+   ]
+  },
+  {
+   "title": "Gullfesten i Bodø: Her feirer heltene med supporterne",
+   "summary": "Bodø/Glimt-spillerne feirer seriegullet sammen med supporterne.",
+   "url": "https://www.nrk.no/artikkel/gullfesten-i-bodo-her-feirer-heltene-med-supporterne-1535880",
+   "image": "https://gfx.nrk.no/IkVxITFz_f88_D2crNbjhASFHw4mKOMa3l5pLUeqYMrg.jpg",
+   "tags": [
+    "Bodø/Glimt",
+    "Eliteserien",
+    "Fotball",
+    "Sport",
+    "Bodø"
+   ],
+   "published": "2026-12-13T20:04:57.000Z",
+   "source": "NRK",
+   "region": "Nordland",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "feirer"
+   ]
+  },
+  {
+   "title": "Kornelia (8) overrasket av Glimt-profil: – Den fineste gaven",
+   "summary": "– Supporterne betyr alt, sier Jens Petter Hauge.",
+   "url": "https://www.nrk.no/artikkel/kornelia-8-overrasket-av-glimt-profil-den-fineste-gaven-1535867",
+   "image": "https://gfx.nrk.no/lWgg4fOdNcyieA5u-j-Uwg-jTWwfCdE7W17Gu9AK0Obg.jpg",
+   "tags": [
+    "Bodø/Glimt",
+    "Eliteserien",
+    "Fotball",
+    "Bodø",
+    "Sarpsborg"
+   ],
+   "published": "2026-12-13T18:55:38.000Z",
+   "source": "NRK",
+   "region": "Østfold",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "overrasket"
+   ]
+  },
+  {
+   "title": "Kristiansund berga plassen – HamKam må spele kvalik",
+   "summary": "",
+   "url": "https://www.nrk.no/artikkel/kristiansund-berga-plassen-hamkam-ma-spele-kvalik-1535711",
+   "image": "https://gfx.nrk.no/RKPNG5aLKcom5RQJmhz1YApyC4CNIfGIN-Bn0nkrmkdw.jpg",
+   "tags": [],
+   "published": "2026-12-13T18:05:25.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "berga"
+   ]
+  },
+  {
+   "title": "Bodø/Glimt er seriemester – se blinkskuddene fra festkvelden",
+   "summary": "Bitende kulde, spenning og nerve. Et fullsatt Aspmyra kunne til slutt slippe jubelen løs for et nytt seriegull.",
+   "url": "https://www.nrk.no/artikkel/bodo-glimt-er-seriemester-se-blinkskuddene-fra-festkvelden-1535857",
+   "image": "https://gfx.nrk.no/DrybnaTA9JbLEcVthmCYtQllAaywIFbEsz29iFkxfi1g.jpg",
+   "tags": [
+    "Bodø/Glimt",
+    "Eliteserien",
+    "Bodø"
+   ],
+   "published": "2026-12-13T17:55:47.000Z",
+   "source": "NRK",
+   "region": "Nordland",
+   "category": "Lokalt",
+   "points": 3,
+   "matched": [
+    "jubel",
+    "nytt "
+   ]
+  },
+  {
+   "title": "Bodø/Glimt seriemestre igjen: – Tidenes sesong",
+   "summary": "Viking presset Bodø/Glimt til døra, men Glimt gjorde til slutt jobben og sikret seg sitt femte seriegull.",
+   "url": "https://www.nrk.no/sport/eliteserien-2026_-bodo_glimt-seriemestre-igjen-1.18096510",
+   "image": "https://gfx.nrk.no/aKoBFLC5HW0Ekkvn2jO-5AhgmT2SnBK5bVpF0_EVynQw.jpg",
+   "tags": [],
+   "published": "2026-12-13T17:55:39.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Sport",
+   "points": 2,
+   "matched": [
+    "tidenes"
+   ]
+  },
+  {
+   "title": "Nedtur for Lindvik – offer for vinden i Tyskland",
+   "summary": "Marius Lindvik klarte ikke å følge opp lørdagens seier i Titisee-Neustadt. Han klarte ikke å ta seg til 2. omgang.\r\nNordmannen måtte hoppe under vanskelige forhold som sistemann i første omgang. Like før hadde japaneren Ryoyu Kobayashi hoppet ned til ledelse, men Lindvik mestret ikke vinden i bakken.\r\nHan landet i stedet på 116 meter og endte på 44. plass – altså et stykke unna de 30 som fikk hoppe finaleomgangen.\r\nDagen før vant Lindvik med to flotte svev på 139 og 144 meter.\r\nI søndagens konkurranse ble det mer spenning knyttet til Isak Andreas Langmo og Johann André Forfang, som var nummer fem og seks etter første omgang.\r\nDe leverte godkjent også i finaleomgangen, og til slutt ble Langmo beste nordmann på 5.-plass. Forfang ble nummer åtte.\r\nKobayashi forsvarte ledelsen fra første omgang og vant foran østerrikerne Maximilian Ortner og Raffael Zimmermann.\r\nKristoffer Eriksen Sundal og Halvor Egner Granerud ble i likhet med Lindvik slått ut i første omgang.\r\n(©NTB)",
+   "url": "https://www.nrk.no/sport/nedtur-for-lindvik-_-offer-for-vinden-i-tyskland-1.18096537",
+   "image": "https://gfx.nrk.no/e-sOXbiKczM_SMTIQu8MHQ4NQYvD8N_nubpnl07-R9WQ.jpg",
+   "tags": [
+    "Sportsnyheter",
+    "Hopp",
+    "menn"
+   ],
+   "published": "2026-12-13T16:46:27.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 4,
+   "matched": [
+    "vant",
+    "seier",
+    "klarte",
+    "mestret"
+   ]
+  },
   {
    "title": "VAR-drama da City avga nye poeng: – Det går bare ikke",
    "summary": "– Alle som ser på dette sier nok bare «godkjenn det», for det første er det helt uskarpt. Det er som om vi er tilbake i 1986. Hva har skjedd med bildet? Du kan ikke annullere dette målet basert på det der, det går bare ikke, reagerer Manchester United-legenden Gary Neville som Sky Sports-ekspert.\r\n– Det vil jeg ikke være med på – om det der er nok til å blåse frispark på Marc Guehi, kommenterte Viaplay-ekspert Tor-Ole Skullerud.\r\nI flere minutter hadde Etihad Stadium og TV-seerne ventet på en avklaring fra VAR om Manchester Citys 3-3-utligning mot Chelsea.\r\nEn situasjon med City-stopper Guehi i forkant av scoringen ble grundig undersøkt.\r\nBønnene ble hørt.\r\nScoringen, der Chelseas Levi Colwill var sist på ballen, ble stående – og ble kampens siste.\r\nDet var andre gang på kort tid at spillerne og publikum måtte smøre seg med tålmodighet.\r\nOgså da Cole Palmer sendte Chelsea i ledelsen 3-2, gikk det flere minutter før scoringen ble godkjent.\r\n– At de (i VAR-rommet) har noen vanskelige beslutninger å ta, er ingen tvil om, men jeg mener de gjør riktig i begge to, konkluderte Skullerud.\r\nErling Braut Haaland hadde tidligere i omgangen innledet det som så ut til å bli en snuoperasjon for vertene etter pause. Med scoringen klatret han opp på delt 19. plass med Nicolas Anelka på tidenes toppscorerliste i Premier League.\r\nPå overtid misset han også en gigantisk sjanse som kunne sikret City seieren.\r\n– Han kommer ikke til å sove på grunn av den, sier Viaplay-ekspert Bojan Djordjic.\r\nEtter full pott på de syv første serierundene har Manchester-klubben vunnet bare én av sine åtte siste ligakamper og tatt syv av 24 mulige poeng.\r\nSøndag kan serieleder Arsenal øke forspranget ytterligere. Martin Ødegaard og co. tar imot Bournemouth klokken 15.",
