@@ -1,9 +1,49 @@
 {
- "generated": "2026-12-14T05:07:32.649Z",
+ "generated": "2026-12-14T22:44:59.142Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci13BgwNe6GX3S7jG4UJk\"}",
- "scanned": 389,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2RpdGid71wyb3pc9hTj\"}",
+ "scanned": 385,
  "items": [
+  {
+   "title": "Vant kunstnerpris: – Jeg er både rørt og stolt",
+   "summary": "Thyra Dragseth bruker blant annet familiens eget arkivmateriale i kunsten. Det har hun nå vunnet pris for.",
+   "url": "https://www.nrk.no/sorlandet/vant-kunstnerpris_-_-jeg-er-bade-rort-og-stolt-1.18095506",
+   "image": "https://gfx.nrk.no/HzDK-pjAE2G4JEMnwcz_fwvGkHcAd3K0tdT4j3yeEB0w.jpg",
+   "tags": [
+    "Agder",
+    "Kunst",
+    "Kultur på Sørlandet",
+    "Agder: Kristiansand"
+   ],
+   "published": "2026-12-14T07:29:00.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Kultur",
+   "points": 3,
+   "matched": [
+    "stolt",
+    "vant"
+   ]
+  },
+  {
+   "title": "Solbergs Anaheim med seier i Canada",
+   "summary": "Stian Solberg og Anaheim Ducks vant 4-3 i søndagens NHL-oppgjør borte mot Toronto Maple Leafs.\r\nSolberg, som har imponert med målpoeng for Anaheim Ducks i NHL, noterte seg verken for scoring eller assist i 4-3-seieren i Canada.\r\nAnaheim ledet 3-1 etter to perioder, men ni minutter ut i tredje periode var lagene like langt. Den avgjørende scoringen kom drøye seks minutter før full tid. Da ble svenske Leo Carlsson matchvinner med sin 4-3-scoring for Anaheim.\r\nSolberg fikk 15 minutter og 42 sekunder på isen.\r\n(©NTB)",
+   "url": "https://www.nrk.no/sport/solbergs-anaheim-med-seier-i-canada-1.18096633",
+   "image": "https://gfx.nrk.no/66iTfrm2t22W4hhhzQrLPwO7kNtDz3jDOx5y6iZnFL7Q.jpg",
+   "tags": [
+    "Sportsnyheter",
+    "Ishockey"
+   ],
+   "published": "2026-12-14T05:14:43.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "vant",
+    "seier"
+   ]
+  },
   {
    "title": "I snart 40 år har Marthe og Truls skapt skiglede i Bymarka",
    "summary": "Med hjemmesnekrede hytter, løyper og utlån av skiutstyr har ekteparet gjort Gråkallen til et sted der tusenvis av barn får leke på ski.",
