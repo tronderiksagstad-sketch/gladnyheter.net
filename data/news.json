@@ -1,9 +1,30 @@
 {
- "generated": "2026-12-14T22:44:59.142Z",
+ "generated": "2026-12-15T16:51:01.267Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2RpdGid71wyb3pc9hTj\"}",
- "scanned": 385,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3re8B8B7uVCZJpqP5bu\"}",
+ "scanned": 388,
  "items": [
+  {
+   "title": "Feirar 100 år med radio",
+   "summary": "",
+   "url": "https://www.nrk.no/artikkel/feirar-100-ar-med-radio-1536056",
+   "image": "https://gfx.nrk.no/Ameoobun1G6oUkcJcQ-_2wfxSjz-kCa1XSJG5idFUy4A.jpg",
+   "tags": [
+    "Radio",
+    "NRK",
+    "Kulturhistorie",
+    "Tromsø",
+    "Troms"
+   ],
+   "published": "2026-12-15T11:32:54.000Z",
+   "source": "NRK",
+   "region": "Troms",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "feira"
+   ]
+  },
   {
    "title": "Vant kunstnerpris: – Jeg er både rørt og stolt",
    "summary": "Thyra Dragseth bruker blant annet familiens eget arkivmateriale i kunsten. Det har hun nå vunnet pris for.",
@@ -449,6 +470,27 @@
    "source": "NRK",
    "region": null,
    "category": "Sport",
+   "points": 4,
+   "matched": [
+    "tidenes",
+    "jubl"
+   ]
+  },
+  {
+   "title": "Reiselivet jublar over Viking-eventyret: – Verd hundrevis av millionar",
+   "summary": "Viking sitt fotballeventyr i Europa er tidenes pasning til reiselivet i Stavanger-regionen, ifølge reiselivssjef. Nå blir det jobba for fleire flyruter.",
+   "url": "https://www.nrk.no/reiselivet-jublar-over-viking-eventyret-verd-hundrevis-av-millionar-1.18086972",
+   "image": "https://gfx.nrk.no/ASQSx4eDFEyWgfvZPfDVdwXvYZ1d0dfx94h680ue9VLg.jpg",
+   "tags": [
+    "Reiseliv",
+    "Viking FK",
+    "Mesterligaen",
+    "Stavanger"
+   ],
+   "published": "2026-12-11T10:51:19.000Z",
+   "source": "NRK",
+   "region": "Rogaland",
+   "category": "Lokalt",
    "points": 4,
    "matched": [
     "tidenes",
