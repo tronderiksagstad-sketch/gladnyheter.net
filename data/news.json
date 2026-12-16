@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15T16:51:01.267Z",
+ "generated": "2026-12-16T08:05:06.190Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci3re8B8B7uVCZJpqP5bu\"}",
- "scanned": 388,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci54Lsua9PGwrC7DiEmhs\"}",
+ "scanned": 382,
  "items": [
   {
    "title": "Feirar 100 år med radio",
