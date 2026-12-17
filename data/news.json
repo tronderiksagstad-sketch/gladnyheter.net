@@ -1,9 +1,30 @@
 {
- "generated": "2026-12-17T00:57:35.850Z",
+ "generated": "2026-12-17T07:20:30.675Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6PZ2EvBdD1enMF6wQSV\"}",
- "scanned": 389,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6tkcAnRoi2ZYs1K9JSd\"}",
+ "scanned": 390,
  "items": [
+  {
+   "title": "Snur tannlegekrisa i bygda: – Glad for at vi endeleg får open tannklinikk",
+   "summary": "Private tannlegar skal ta eit større løft innan det offentlege tannhelsetilbodet i Agder, spesielt i distrikta. Åmli er først ut.",
+   "url": "https://www.nrk.no/artikkel/snur-tannlegekrisa-i-bygda-glad-for-at-vi-endeleg-far-open-tannklinikk-1536186",
+   "image": "https://gfx.nrk.no/SPc65DmWHvqm_E_HrolmEwAAGS5qb4F9gmBRxcoPqu3g.jpg",
+   "tags": [
+    "Tannhelse",
+    "Distriktspolitikk",
+    "Fylkespolitikk",
+    "Helse",
+    "Åmli"
+   ],
+   "published": "2026-12-17T05:00:00.000Z",
+   "source": "NRK",
+   "region": "Sørlandet",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "glad "
+   ]
+  },
   {
    "title": "Start-legenden hedret: Ruthford Pedersen fikk idrettspris",
    "summary": "Erik Ruthford Pedersen (80) er tildelt Kristiansand kommunes idrettspris for sitt mangeårige engasjement i Idrettsklubben Start.",
