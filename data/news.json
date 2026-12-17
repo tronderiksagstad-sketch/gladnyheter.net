@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17T07:20:30.675Z",
+ "generated": "2026-12-17T15:08:01.831Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci6tkcAnRoi2ZYs1K9JSd\"}",
- "scanned": 390,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7WQM7YXfqzfRJF2YoM1\"}",
+ "scanned": 391,
  "items": [
   {
    "title": "Snur tannlegekrisa i bygda: – Glad for at vi endeleg får open tannklinikk",
@@ -669,21 +669,6 @@
    "matched": [
     "åpner",
     "nytt "
-   ]
-  },
-  {
-   "title": "Her er dei nominerte til Lytternes romanpris",
-   "summary": "",
-   "url": "https://www.nrk.no/artikkel/her-er-dei-nominerte-til-lytternes-romanpris-1534458",
-   "image": "https://gfx.nrk.no/WX4ZBf8tTvhuLmVzhc5cmAv4_BS_ZRIykhfgdOsLmPcg.jpg",
-   "tags": [],
-   "published": "2026-12-03T07:56:51.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
-   "points": 2,
-   "matched": [
-    "nominert"
    ]
   }
  ]
