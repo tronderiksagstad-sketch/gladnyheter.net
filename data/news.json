@@ -1,9 +1,30 @@
 {
- "generated": "2026-12-18T05:28:30.008Z",
+ "generated": "2026-12-18T12:52:09.153Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8e2E6wjtN4VV38fB6Py\"}",
- "scanned": 394,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9DrJpPGAucvWzwzt2cH\"}",
+ "scanned": 456,
  "items": [
+  {
+   "title": "Satt ut av Haalands nisse-stunt: – Han mistet det fullstendig",
+   "summary": "Da superstjerna gjentok fjorårets julespøk, var det spesielt én reaksjon som overrasket ham stort.",
+   "url": "https://www.nrk.no/artikkel/satt-ut-av-haalands-nisse-stunt-han-mistet-det-fullstendig-1536290",
+   "image": "https://gfx.nrk.no/ezxgiDNaIQB5KliSIonv-wD-wMXPo6ScVi15tHCN6kcg.jpg",
+   "tags": [
+    "Erling Braut Haaland",
+    "Jul",
+    "Sosiale medier",
+    "Humor",
+    "Manchester City"
+   ],
+   "published": "2026-12-17T10:30:48.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "overrasket"
+   ]
+  },
   {
    "title": "Snur tannlegekrisa i bygda: – Glad for at vi endeleg får open tannklinikk",
    "summary": "Private tannlegar skal ta eit større løft innan det offentlege tannhelsetilbodet i Agder, spesielt i distrikta. Åmli er først ut.",
@@ -647,28 +668,6 @@
    "matched": [
     "vant",
     "seier"
-   ]
-  },
-  {
-   "title": "KI skaper nytt skille blant eldre: – Er det ikke ekte?",
-   "summary": "Kunstig intelligens åpner et nytt landskap av muligheter, men ikke alle har forutsetningene eller interessen for å ta dem i bruk.",
-   "url": "https://www.nrk.no/ki-skaper-nytt-skille-blant-eldre-er-det-ikke-ekte-1.18086992",
-   "image": "https://gfx.nrk.no/LuoyH_eZLDzVLW3CKWB44QUH2szJn8JSdflvFoPvI7Mw.jpg",
-   "tags": [
-    "Kunstig intelligens",
-    "Eldre",
-    "Digitalisering",
-    "Teknologi",
-    "Vestfold"
-   ],
-   "published": "2026-12-04T09:28:35.000Z",
-   "source": "NRK",
-   "region": "Vestfold",
-   "category": "Lokalt",
-   "points": 2,
-   "matched": [
-    "åpner",
-    "nytt "
    ]
   }
  ]
