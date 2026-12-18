@@ -1,9 +1,28 @@
 {
- "generated": "2026-12-18T12:52:09.153Z",
+ "generated": "2026-12-18T18:09:14.420Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9DrJpPGAucvWzwzt2cH\"}",
- "scanned": 456,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9e2rJ3ihTejJCKDbDUB\"}",
+ "scanned": 454,
  "items": [
+  {
+   "title": "Steen Olsen om støtten i livets tøffeste periode: – Glad hun orker det",
+   "summary": "Kneproblemene har preget mer enn karrieren til Alexander Steen Olsen (25). Samboeren Øyunn Gustavsen (24) forteller om hverdagen da han hadde det som tøffest.",
+   "url": "https://www.nrk.no/artikkel/steen-olsen-om-stotten-i-livets-toffeste-periode-glad-hun-orker-det-1536100",
+   "image": "https://gfx.nrk.no/TX9he7O0Qcj15ahLlcIU2A-q8NwGy0LjtBKuh8b6YNCQ.jpg",
+   "tags": [
+    "Alpint",
+    "Vintersport",
+    "Idrett"
+   ],
+   "published": "2026-12-18T16:54:39.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "glad "
+   ]
+  },
   {
    "title": "Satt ut av Haalands nisse-stunt: – Han mistet det fullstendig",
    "summary": "Da superstjerna gjentok fjorårets julespøk, var det spesielt én reaksjon som overrasket ham stort.",
