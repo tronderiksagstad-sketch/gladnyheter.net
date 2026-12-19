@@ -1,9 +1,29 @@
 {
- "generated": "2026-12-18T22:02:54.143Z",
+ "generated": "2026-12-19T01:21:26.130Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9wrJLGSQM92ctHTdzYU\"}",
- "scanned": 453,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiACzFKuM2utTMWS8ebbn\"}",
+ "scanned": 454,
  "items": [
+  {
+   "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
+   "summary": "Nora Mørk synes det er enormt tungt å ikke innfri forventningene i EM, men minner om at Norge ikke bare kan spasere til gull.",
+   "url": "https://www.nrk.no/artikkel/nora-mork-med-klar-melding-etter-semifinaledramaet-vi-er-ikke-maskiner-1536527",
+   "image": "https://gfx.nrk.no/7W00Ibbxyw_rrKkIGSK0EgecAWz5TPi_aTEWmNC45BKA.jpg",
+   "tags": [
+    "Håndball-EM",
+    "Håndballandslaget",
+    "Håndball",
+    "Sport"
+   ],
+   "published": "2026-12-18T21:23:58.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Sport",
+   "points": 2,
+   "matched": [
+    "gull "
+   ]
+  },
   {
    "title": "Steen Olsen om støtten i livets tøffeste periode: – Glad hun orker det",
    "summary": "Kneproblemene har preget mer enn karrieren til Alexander Steen Olsen (25). Samboeren Øyunn Gustavsen (24) forteller om hverdagen da han hadde det som tøffest.",
