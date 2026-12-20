@@ -1,9 +1,29 @@
 {
- "generated": "2026-12-20T06:25:16.586Z",
+ "generated": "2026-12-20T13:25:02.209Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiCVy6FusmNpHETYy48Yj\"}",
- "scanned": 452,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiD3yf4LiesSpciKCagGu\"}",
+ "scanned": 446,
  "items": [
+  {
+   "title": "16 år og klar for bryllup",
+   "summary": "",
+   "url": "https://www.nrk.no/artikkel/16-ar-og-klar-for-bryllup-1529268",
+   "image": "https://gfx.nrk.no/kIz97LjM7LWbLTocfgPvFgm43hQuuSkJ7yi5Yr27XNhQ.jpg",
+   "tags": [
+    "Religion",
+    "Vestland",
+    "Barn",
+    "Kriminalitet"
+   ],
+   "published": "2026-12-20T07:04:19.000Z",
+   "source": "NRK",
+   "region": "Vestland",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "bryllup"
+   ]
+  },
   {
    "title": "Nora Mørk med klar melding etter semifinaledramaet: – Vi er ikke maskiner",
    "summary": "Nora Mørk synes det er enormt tungt å ikke innfri forventningene i EM, men minner om at Norge ikke bare kan spasere til gull.",
