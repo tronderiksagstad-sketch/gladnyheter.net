@@ -1,13 +1,33 @@
 {
- "generated": "2026-12-20T18:26:42.873Z",
+ "generated": "2026-12-20T22:27:28.037Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDSyxSncr2vYCmZRRTHg\"}",
- "scanned": 446,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiDmLpFbrhGjVrdxohUqN\"}",
+ "scanned": 448,
  "items": [
   {
    "title": "Norge legger inn protest etter bronsefinalen: – Vi føler at vi har en god sak",
    "summary": "Norge legger inn protest etter den omdiskuterte VAR-avgjørelsen mot Ungarn.",
    "url": "https://www.nrk.no/artikkel/norge-legger-inn-protest-etter-bronsefinalen-vi-foler-at-vi-har-en-god-sak-1536594",
+   "image": "https://gfx.nrk.no/YYoGOlZLqIZP3DfKp2xskAMag97UUDtvJYxAPhYJjdSA.jpg",
+   "tags": [
+    "Håndball-EM",
+    "Håndball",
+    "Håndballandslaget",
+    "Sport"
+   ],
+   "published": "2026-12-20T16:15:48.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Sport",
+   "points": 2,
+   "matched": [
+    "bronse"
+   ]
+  },
+  {
+   "title": "Norge har lagt inn protest etter bronsefinalen: – Vi føler at vi har en god sak",
+   "summary": "Norge har lagt inn protest etter den omdiskuterte VAR-avgjørelsen mot Ungarn.",
+   "url": "https://www.nrk.no/artikkel/norge-har-lagt-inn-protest-etter-bronsefinalen-vi-foler-at-vi-har-en-god-sak-1536594",
    "image": "https://gfx.nrk.no/YYoGOlZLqIZP3DfKp2xskAMag97UUDtvJYxAPhYJjdSA.jpg",
    "tags": [
     "Håndball-EM",
