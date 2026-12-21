@@ -1,9 +1,95 @@
 {
- "generated": "2026-12-21T08:59:08.265Z",
+ "generated": "2026-12-21T19:02:04.427Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiEbWdzKqSNjXsAVYhoNW\"}",
- "scanned": 448,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFPVAVvZ7XgR3z4kDaaS\"}",
+ "scanned": 436,
  "items": [
+  {
+   "title": "HamKam reddet plassen",
+   "summary": "Kongsvinger mislyktes i kvalifiseringen for femte gang på rad. HamKam skal spille i Eliteserien 2027 for sjette strake året.",
+   "url": "https://www.nrk.no/artikkel/hamkam-reddet-plassen-1536709",
+   "image": "https://gfx.nrk.no/PBRZFxkrhQIcQBuZo7Z-wwd_G0Abexh4RaobJ1F96ggA.jpg",
+   "tags": [
+    "HamKam",
+    "Eliteserien",
+    "Hamar",
+    "Kongsvinger"
+   ],
+   "published": "2026-12-21T18:58:10.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Sport",
+   "points": 2,
+   "matched": [
+    "reddet"
+   ]
+  },
+  {
+   "title": "Tjener 100.000 i året – gir bort 10.000: – Fin måte å hjelpe andre på",
+   "summary": "Selv med lav inntekt, nyfødt barn eller helt ny jobb, gir disse unge bort 10 prosent av lønna. Filosof Henrik Syse tror det er en motreaksjon.",
+   "url": "https://www.nrk.no/artikkel/tjener-100000-i-aret-gir-bort-10000-fin-mate-a-hjelpe-andre-pa-1535611",
+   "image": "https://gfx.nrk.no/lFl0SxMQleFLRXf7J2IPxgEwM0BgzJxRQaXQnqFUpHvw.jpg",
+   "tags": [
+    "Bistand",
+    "Frivillighet",
+    "Personlig økonomi",
+    "Hjelpeorganisasjoner",
+    "Ungdom",
+    "Rogaland"
+   ],
+   "published": "2026-12-21T15:26:23.000Z",
+   "source": "NRK",
+   "region": "Rogaland",
+   "category": "Lokalt",
+   "points": 5,
+   "matched": [
+    "nyfødt",
+    "gir bort",
+    "frivillig"
+   ]
+  },
+  {
+   "title": "Kjære dagbok, i dag reiser jeg fra barna mine",
+   "summary": "Eier av dagbok: Kjerstin Ofstad Drager (42)Om Kjerstin: Psyk og fargerikMål for 2026: Bli frisk(ere)",
+   "url": "https://www.nrk.no/artikkel/kjare-dagbok-i-dag-reiser-jeg-fra-barna-mine-1535145",
+   "image": "https://gfx.nrk.no/dhh4j6yvEHnJ-YFGOYBHHAZqK2Srx21xPWYkUeBzxi2A.jpg",
+   "tags": [
+    "Mental helse",
+    "Psykologi",
+    "Helse",
+    "Familieliv",
+    "Ensomhet",
+    "Buskerud",
+    "Modum"
+   ],
+   "published": "2026-12-21T14:32:12.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Helse",
+   "points": 2,
+   "matched": [
+    "frisk "
+   ]
+  },
+  {
+   "title": "Får støtte fra Europa etter avvist protest: – De har sett de samme bildene",
+   "summary": "EHF har avslått Norges protest etter bronsefinalen mot Ungarn. Landslagstrener Ole Gustav Gjekstad melder om bred støtte fra trenerkollegaer for at Norge sa ifra.",
+   "url": "https://www.nrk.no/artikkel/far-stotte-fra-europa-etter-avvist-protest-de-har-sett-de-samme-bildene-1536620",
+   "image": "https://gfx.nrk.no/j1XQ21lNKvs9IfG23yX4vw3ZPKfoeZ6vdx_AIWxazEPA.jpg",
+   "tags": [
+    "Håndballandslaget",
+    "Håndball",
+    "Sport"
+   ],
+   "published": "2026-12-21T08:52:12.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Sport",
+   "points": 2,
+   "matched": [
+    "bronse"
+   ]
+  },
   {
    "title": "Norge legger inn protest etter bronsefinalen: – Vi føler at vi har en god sak",
    "summary": "Norge legger inn protest etter den omdiskuterte VAR-avgjørelsen mot Ungarn.",
