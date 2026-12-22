@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T01:29:32.177Z",
+ "generated": "2026-12-22T08:58:40.038Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiFu39vURNzaYHch1qSBS\"}",
- "scanned": 20,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGVH8yGphTAicNUtJMGP\"}",
+ "scanned": 440,
  "items": [
   {
    "title": "Jubler: Dette kan bli skianleggenes redning",
@@ -31,6 +31,26 @@
    "title": "HamKam reddet plassen",
    "summary": "Kongsvinger mislyktes i kvalifiseringen for femte gang på rad. HamKam skal spille i Eliteserien 2027 for sjette strake året.",
    "url": "https://www.nrk.no/artikkel/hamkam-reddet-plassen-1536709",
+   "image": "https://gfx.nrk.no/PBRZFxkrhQIcQBuZo7Z-wwd_G0Abexh4RaobJ1F96ggA.jpg",
+   "tags": [
+    "HamKam",
+    "Eliteserien",
+    "Hamar",
+    "Kongsvinger"
+   ],
+   "published": "2026-12-21T18:58:10.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Sport",
+   "points": 2,
+   "matched": [
+    "reddet"
+   ]
+  },
+  {
+   "title": "Myhre etter at HamKam reddet plassen: – Mye følelser",
+   "summary": "Kongsvinger mislyktes i kvalifiseringen for femte gang på rad. HamKam skal spille i Eliteserien 2027 for sjette strake året.",
+   "url": "https://www.nrk.no/artikkel/myhre-etter-at-hamkam-reddet-plassen-mye-folelser-1536709",
    "image": "https://gfx.nrk.no/PBRZFxkrhQIcQBuZo7Z-wwd_G0Abexh4RaobJ1F96ggA.jpg",
    "tags": [
     "HamKam",
