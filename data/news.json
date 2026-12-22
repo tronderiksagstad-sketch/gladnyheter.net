@@ -1,9 +1,29 @@
 {
- "generated": "2026-12-22T16:50:53.317Z",
+ "generated": "2026-12-22T22:00:38.479Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiH7HaGEpEfDadxKqF2Ny\"}",
- "scanned": 436,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHWukZ3XAnRM1hpXBsBg\"}",
+ "scanned": 431,
  "items": [
+  {
+   "title": "Blodpris på multer – klimaendringer gir færre bær",
+   "summary": "Om du ikke allerede har sikret deg «skogens gull» kan multekremen bli kostbar.",
+   "url": "https://www.nrk.no/artikkel/blodpris-pa-multer-klimaendringer-gir-farre-bar-1536687",
+   "image": "https://gfx.nrk.no/yWm0fDqf7AsPkN_6VW0-RwJRL_p71arBhG6zkZZGV7Fg.jpg",
+   "tags": [
+    "Matpriser",
+    "Julehandel",
+    "Matkultur",
+    "Vestfold"
+   ],
+   "published": "2026-12-22T19:42:09.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Vitenskap",
+   "points": 2,
+   "matched": [
+    "gull "
+   ]
+  },
   {
    "title": "Ut mot gavetrend: – Det er jo bare kvalmt",
    "summary": "Flere millioner nordmenn sverger til en bestemt app for å gjøre julen enklere, det får enkelte til å reagere.",
