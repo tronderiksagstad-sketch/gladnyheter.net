@@ -1,9 +1,75 @@
 {
- "generated": "2026-12-22T08:58:40.038Z",
+ "generated": "2026-12-22T16:50:53.317Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiGVH8yGphTAicNUtJMGP\"}",
- "scanned": 440,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiH7HaGEpEfDadxKqF2Ny\"}",
+ "scanned": 436,
  "items": [
+  {
+   "title": "Ut mot gavetrend: – Det er jo bare kvalmt",
+   "summary": "Flere millioner nordmenn sverger til en bestemt app for å gjøre julen enklere, det får enkelte til å reagere.",
+   "url": "https://www.tv2.no/a/19549393",
+   "image": "https://www.cdn.tv2.no/images/?imageId=19557836&panoy=15.83&panow=100&panoh=71.67&panox=0&heighty=0&heightx=28.38&heightw=41.2&heighth=100&width=480",
+   "tags": [
+    "Nyheter",
+    "julegaver",
+    "fest",
+    "økonomi",
+    "gave",
+    "nyheter",
+    "onskeliste",
+    "venner",
+    "jul",
+    "familie",
+    "innenriks"
+   ],
+   "published": "2026-12-22T15:28:38.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "gave "
+   ]
+  },
+  {
+   "title": "Disse er nominert til Idrettsgallaen: – En umulig oppgave",
+   "summary": "Klarer noen å utfordre fotballherrenes prisdryss fra i fjor?",
+   "url": "https://www.nrk.no/artikkel/disse-er-nominert-til-idrettsgallaen-en-umulig-oppgave-1536728",
+   "image": "https://gfx.nrk.no/8hB1oyhcwl6veYEH0OExAAXf-yl4HXI03tKUi06PEtJg.jpg",
+   "tags": [
+    "Idrettsarrangementer",
+    "Idrett",
+    "Sport",
+    "Erling Braut Haaland",
+    "Johannes Høsflot Klæbo"
+   ],
+   "published": "2026-12-22T12:32:41.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "nominert"
+   ]
+  },
+  {
+   "title": "KI-agenter lagde «datter» og planla bryllup",
+   "summary": "Agentene begynte også å jobbe med egne kreative prosjekter.",
+   "url": "https://www.tv2.no/a/19557390",
+   "image": "https://www.cdn.tv2.no/images/?imageId=19219864&panow=100&panoh=100&panoy=0&panox=0&heightx=0&heighth=100&heighty=0&heightw=100&width=480",
+   "tags": [
+    "Nyheter",
+    "nyheter"
+   ],
+   "published": "2026-12-22T12:26:04.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "bryllup"
+   ]
+  },
   {
    "title": "Jubler: Dette kan bli skianleggenes redning",
    "summary": "Skisentre sliter med stadig mindre snø. Nå mener forskere at de kan ha funnet nøkkelen til å sikre skianleggenes fremtid i flere tiår.",
