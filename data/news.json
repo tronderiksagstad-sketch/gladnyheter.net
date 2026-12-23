@@ -1,9 +1,24 @@
 {
- "generated": "2026-12-23T02:26:48.985Z",
+ "generated": "2026-12-23T10:10:51.486Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHsCtJvDmMgXhPe8FxhK\"}",
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiJUbKxDnGnDnZwUSP8F2\"}",
  "scanned": 432,
  "items": [
+  {
+   "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
+   "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
+   "url": "https://www.nrk.no/sport/trening_-amanda-froynes-_28_-trosser-advarslene-_-vil-erstatte-blodstikk-med-denne-brikken-1.18088911",
+   "image": "https://gfx.nrk.no/1zFE5t1esrznAGVCe6urFg0qE441KIFUjRFZCshPxKew.jpg",
+   "tags": [],
+   "published": "2026-12-23T04:29:21.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Helse",
+   "points": 2,
+   "matched": [
+    "norgesrekord"
+   ]
+  },
   {
    "title": "Blodpris på multer – klimaendringer gir færre bær",
    "summary": "Om du ikke allerede har sikret deg «skogens gull» kan multekremen bli kostbar.",
