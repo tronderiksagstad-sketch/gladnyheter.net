@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T22:00:38.479Z",
+ "generated": "2026-12-23T02:26:48.985Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHWukZ3XAnRM1hpXBsBg\"}",
- "scanned": 431,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiHsCtJvDmMgXhPe8FxhK\"}",
+ "scanned": 432,
  "items": [
   {
    "title": "Blodpris på multer – klimaendringer gir færre bær",
