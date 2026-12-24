@@ -1,9 +1,120 @@
 {
- "generated": "2026-12-24T03:19:37.727Z",
+ "generated": "2026-12-24T11:32:48.567Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKq3iGwZHDiZuCe9uWxD\"}",
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLUezUZLPpuQqd9gUPMi\"}",
  "scanned": 435,
  "items": [
+  {
+   "title": "Her kan du sjå Jul på Dyredilla",
+   "summary": "Barne-tv-programmet frå Tromsø feirar julaftan med eit reinsdyr på besøk.",
+   "url": "https://www.nrk.no/artikkel/her-kan-du-sja-jul-pa-dyredilla-1536884",
+   "image": "https://gfx.nrk.no/sG4aczac4Pf5dFmkz_dG5QZmPEwzhCNrWEhPEnG7NbUg.jpg",
+   "tags": [
+    "TV-serier",
+    "Jul",
+    "NRK",
+    "Barn",
+    "TV",
+    "Troms",
+    "Tromsø"
+   ],
+   "published": "2026-12-24T11:31:10.000Z",
+   "source": "NRK",
+   "region": "Troms",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "feira"
+   ]
+  },
+  {
+   "title": "Bruker 5000 kroner på julegåve per tilsett: – Eg «maksar»",
+   "summary": "Nokre bedrifter kniper på gåvene til tilsette, mens andre tar den heilt ut.",
+   "url": "https://www.nrk.no/artikkel/bruker-5000-kroner-pa-julegave-per-tilsett-eg-maksar-1536230",
+   "image": "https://gfx.nrk.no/98QtN4Wq8qSuWQHoN8PDjQRzmLEkgSMR4D_GrQfrhLsQ.jpg",
+   "tags": [
+    "Jul",
+    "Arbeidsliv",
+    "Tradisjoner",
+    "Næringsliv",
+    "Sandnes",
+    "Stavanger",
+    "Rogaland"
+   ],
+   "published": "2026-12-24T11:17:25.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "gåve"
+   ]
+  },
+  {
+   "title": "Tidenes julegave kan gi byggestart for Nye Tromsøhallen til sommeren",
+   "summary": "Ekstra juleglede hos han som har jobbet med prosjektet i 20 år.",
+   "url": "https://www.nrk.no/artikkel/tidenes-julegave-kan-gi-byggestart-for-nye-tromsohallen-til-sommeren-1536903",
+   "image": "https://gfx.nrk.no/2yIHnFJLGlV8Rn0HiJ1XEwhOBZ1C2a-Gk_m-OZzvTcNQ.jpg",
+   "tags": [
+    "Idrett",
+    "Breddeidrett",
+    "Idrettspolitikk",
+    "Robek-lista",
+    "Tromsø",
+    "Troms"
+   ],
+   "published": "2026-12-24T10:52:32.000Z",
+   "source": "NRK",
+   "region": "Troms",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "tidenes"
+   ]
+  },
+  {
+   "title": "Suksess i Danmark og mål om A-landslaget",
+   "summary": "Runar Norheim (21) drømmer om EM for Norge i 2028.",
+   "url": "https://www.nrk.no/artikkel/suksess-i-danmark-og-mal-om-a-landslaget-1536866",
+   "image": "https://gfx.nrk.no/5S4vFxT7z5lwM0qqVXlz1QJMTQ1gRmL5EeGqzQlKdQ_A.jpg",
+   "tags": [
+    "Fotball",
+    "Fotballandslaget",
+    "Internasjonal fotball",
+    "Senja",
+    "Troms",
+    "Tromsø IL",
+    "Fotball-EM"
+   ],
+   "published": "2026-12-24T09:29:22.000Z",
+   "source": "NRK",
+   "region": "Troms",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "suksess"
+   ]
+  },
+  {
+   "title": "Holdt suksessoppskrift hemmelig i alle år: Nå har Kjell (80) delt den videre",
+   "summary": "",
+   "url": "https://www.nrk.no/artikkel/holdt-suksessoppskrift-hemmelig-i-alle-ar-na-har-kjell-80-delt-den-videre-1536600",
+   "image": "https://gfx.nrk.no/cdyhSeK7qfeNRnqlTEDsaQDBRTuaxEI5c0JKECTBt-Iw.jpg",
+   "tags": [
+    "Matkultur",
+    "Historie",
+    "Finnmark",
+    "Vadsø"
+   ],
+   "published": "2026-12-24T06:29:29.000Z",
+   "source": "NRK",
+   "region": "Finnmark",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "suksess"
+   ]
+  },
   {
    "title": "Amanda (28) trosser advarslene – vil erstatte blodstikk med denne brikken",
    "summary": "Flere har forsøkt og mislyktes. Likevel vil norgesrekordholder Amanda Frøynes forsøke å revolusjonere idretten med et plaster på overarmen.",
