@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T23:00:54.380Z",
+ "generated": "2026-12-24T03:19:37.727Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKVKT9yEiYgVB3jteTtF\"}",
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiKq3iGwZHDiZuCe9uWxD\"}",
  "scanned": 435,
  "items": [
   {
