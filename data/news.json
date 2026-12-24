@@ -1,9 +1,79 @@
 {
- "generated": "2026-12-24T18:48:21.412Z",
+ "generated": "2026-12-24T23:29:19.718Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiM3sKVUJTaiHPrB4R7Q5\"}",
- "scanned": 440,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMRHq4qfR8mxfGkvkBnk\"}",
+ "scanned": 441,
  "items": [
+  {
+   "title": "Julestorm i USA: Reddet ut med kajakk",
+   "summary": "Det er varslet styrtflom flere steder og det er erklært unntakstilstand i Georgia.",
+   "url": "https://www.tv2.no/a/19564347",
+   "image": "https://www.cdn.tv2.no/images/?imageId=19564355&panow=100&panoy=0&panoh=100&panox=0&heightw=100&heighth=100&heighty=0&heightx=0&width=480",
+   "tags": [
+    "Nyheter",
+    "utenriks",
+    "usa",
+    "nyheter",
+    "new-york"
+   ],
+   "published": "2026-12-24T22:34:25.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "reddet"
+   ]
+  },
+  {
+   "title": "Nasa feirar jul med bilde av «juletreklynge»",
+   "summary": "I verdsrommet ligg stjernene forma som ei julehelsing.",
+   "url": "https://www.nrk.no/artikkel/nasa-feirar-jul-med-bilde-av-juletreklynge-1536923",
+   "image": "https://gfx.nrk.no/biBB15zuCRSFX_tevtGAcgnYsrpptumKOEUtemD68MfA.jpg",
+   "tags": [
+    "Jul",
+    "Luftfart",
+    "Forsvaret",
+    "Astronomi"
+   ],
+   "published": "2026-12-24T20:00:37.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "feira"
+   ]
+  },
+  {
+   "title": "Møttes på mandag – gift på onsdag",
+   "summary": "Brudeparet som ga hverandre sitt ja, er ikke akkurat av den tålmodige sorten. Og det er det kanskje særlig én god grunn til.",
+   "url": "https://www.tv2.no/a/19557479",
+   "image": "https://www.cdn.tv2.no/images/?imageId=19562457&panoy=0&panox=0&panow=100&panoh=100&heightx=0&heightw=100&heighth=100&heighty=0&width=480",
+   "tags": [
+    "Nyheter",
+    "bryllup",
+    "nyheter",
+    "sosiale-medier",
+    "kristendom",
+    "religion",
+    "lille-julaften",
+    "jul",
+    "innenriks",
+    "gardermoen",
+    "forhold",
+    "flyplass",
+    "bryllupsfest"
+   ],
+   "published": "2026-12-24T18:58:28.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "bryllup"
+   ]
+  },
   {
    "title": "Gir bort gratis ryper til fremmede: – Det varmer å se hvor glade folk blir",
    "summary": "For mange handler julen om å gi. Simen Utsi Pettersen gir ryper til fremmede som ikke lenger kan jakte selv.",
@@ -1082,57 +1152,6 @@
    "points": 2,
    "matched": [
     "jubl"
-   ]
-  },
-  {
-   "title": "Strand Larsen-scoring ikke nok for Palace",
-   "summary": "Jørgen Strand Larsen leverte en ekte spisscoring, men Crystal Palace greide likevel ikke å spille seg til mer enn 2-2 borte mot polske Jagiellonia Bialystok i europaligaen.\r\nResultatet inngår i en lang rekke poengtap for klubben som er alene på bunn av Premier League-tabellen.\r\nMen Strand Larsen forsøkte å gjøre sitt for å hjelpe arbeidsgiveren sin til en sjelden seier. Kvarteret var passert da han plukket opp en ball i boksen og banket den i nettet.\r\nFør pause skulle ledelsen skifte hender, og scoringer av Ousmane Sow og Kajetan Szmyt sørget for at det sto 2-1 til pause.\r\nNordmannen ble byttet av til fordel for Jean Philippe Mateta like før timen spilt, og i annenomgangen reddet Edward Nketiah uavgjort og 2-2 for engelskmennene.\r\n(©NTB)",
-   "url": "https://www.nrk.no/sport/strand-larsen-scoring-ikke-nok-for-palace-1.18095797",
-   "image": "https://gfx.nrk.no/P5lJKy-GebirN1e5Nu31aALO-I1We01K7pAvhYi3gNqw.jpg",
-   "tags": [
-    "Sportsnyheter"
-   ],
-   "published": "2026-12-10T19:55:33.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
-   "points": 3,
-   "matched": [
-    "reddet",
-    "seier"
-   ]
-  },
-  {
-   "title": "– Tror mange får en aha-opplevelse",
-   "summary": "Er du glad i julekaker fra butikken?",
-   "url": "https://www.tv2.no/a/19510371",
-   "image": "https://www.cdn.tv2.no/images/?imageId=19510388&panow=100&panoh=100&panoy=0&panox=0&heighty=0&heightx=0&heightw=100&heighth=100&width=480",
-   "tags": [
-    "Nyheter",
-    "brune-pinner",
-    "nyheter",
-    "mat",
-    "lussekatter",
-    "julekaker",
-    "tilsetningsstoffer",
-    "jul",
-    "innenriks",
-    "frifor",
-    "forbruker",
-    "coop",
-    "pepperkaker",
-    "berthas",
-    "ultraprosessert",
-    "tv-2-hjelper-deg",
-    "smultringer"
-   ],
-   "published": "2026-12-10T18:59:33.000Z",
-   "source": "TV 2",
-   "region": null,
-   "category": "Mat og reise",
-   "points": 2,
-   "matched": [
-    "glad "
    ]
   }
  ]
