@@ -1,9 +1,53 @@
 {
- "generated": "2026-12-24T11:32:48.567Z",
+ "generated": "2026-12-24T18:48:21.412Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiLUezUZLPpuQqd9gUPMi\"}",
- "scanned": 435,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiM3sKVUJTaiHPrB4R7Q5\"}",
+ "scanned": 440,
  "items": [
+  {
+   "title": "Gir bort gratis ryper til fremmede: – Det varmer å se hvor glade folk blir",
+   "summary": "For mange handler julen om å gi. Simen Utsi Pettersen gir ryper til fremmede som ikke lenger kan jakte selv.",
+   "url": "https://www.nrk.no/artikkel/gir-bort-gratis-ryper-til-fremmede-det-varmer-a-se-hvor-glade-folk-blir-1536778",
+   "image": "https://gfx.nrk.no/wHaiOcqyLXyPXNb4EvQT-A8hYDltQIfjBBj2NJvDTRwA.jpg",
+   "tags": [
+    "Jul",
+    "Frivillighet",
+    "Tradisjoner",
+    "Mat",
+    "Kautokeino",
+    "Jakt",
+    "Nord-Norge"
+   ],
+   "published": "2026-12-24T13:01:15.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Mat og reise",
+   "points": 3,
+   "matched": [
+    "gir bort",
+    "frivillig"
+   ]
+  },
+  {
+   "title": "Flere vender tilbake til julegudstjenestene: – Viktig å bevare tradisjonen",
+   "summary": "Det er færre som går i kirken på julaften enn for ti år siden, men de siste årene har det vært en jevn økning igjen.",
+   "url": "https://www.nrk.no/artikkel/flere-vender-tilbake-til-julegudstjenestene-viktig-a-bevare-tradisjonen-1536892",
+   "image": "https://gfx.nrk.no/RnMwVPkYFxKOQ50kE6q8AQPjAEcOCctkK5ignUdyR4Ow.jpg",
+   "tags": [
+    "Den norske kirke",
+    "Jul",
+    "Tradisjoner",
+    "Bodø"
+   ],
+   "published": "2026-12-24T12:27:23.000Z",
+   "source": "NRK",
+   "region": "Nordland",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "vender tilbake"
+   ]
+  },
   {
    "title": "Her kan du sjå Jul på Dyredilla",
    "summary": "Barne-tv-programmet frå Tromsø feirar julaftan med eit reinsdyr på besøk.",
@@ -319,8 +363,8 @@
    ],
    "published": "2026-12-21T14:32:12.000Z",
    "source": "NRK",
-   "region": null,
-   "category": "Helse",
+   "region": "Buskerud",
+   "category": "Lokalt",
    "points": 2,
    "matched": [
     "frisk "
@@ -1089,25 +1133,6 @@
    "points": 2,
    "matched": [
     "glad "
-   ]
-  },
-  {
-   "title": "Pallplass på Knotten – svenske tok seieren og gul trøye",
-   "summary": "Etter en god start på verdenscupsesongen lå Karoline Knotten på andreplass i verdenscupen før sprinten i Le Grand Bornand.\r\n– Da blir det spennende mot Knotten, sa TV 2 sin ekspert Ole Einar Bjørndalen da leder i verdenscupen Océane Michelon bommet på liggende.\r\nMed ti av ti treff på standplass gikk Knotten for både sin første verdenscupseier og ledelsen sammenlagt.\r\nHun tok ledelsen i mål, men det kom flere sterke løpere bak. Svenske Elvira Öberg vant foran Lisa Vittozzi, mens Knotten sitt løp holdt til tredjeplass.\r\n– Det er et kjempeløp igjen, sa NRK-kommentator Bjørn om Öberg.\r\n– Hun fremstår i dag som verdens beste kvinnelige skiskytter, la han til.\r\nSeieren var nok til at svensken også klatret forbi både Knotten og Michelon sammenlagt. Også Vittozzi gikk forbi Knotten i sammendraget.\r\n– Det er kjempetett da, men det er kult. Jeg drømte ikke om gul trøye før sesongen. Det var ikke i tankene mine engang. Jeg vil være stabil topp ti, og jeg tror jeg skal holde meg til det, sa Knotten til NRK om verdenscupsammendraget etter løpet.\r\nMaren Kirkeeide kom på fjerdeplass. Arnekleiv gikk inn til en 17.-plass, Marthe Kråkstad Johansen havnet på 21.-plass, og Guro Ytterhus 41.-plass.\r\nFire bom ødela for Ingrid Landmark Tandrevold som havnet på plassen bak Ytterhus.",
-   "url": "https://www.nrk.no/sport/pallplass-pa-knotten-_-svenske-tok-seieren-og-gul-troye-1.18095635",
-   "image": "https://gfx.nrk.no/fgQw4XEtTLamx6My_fqwXgGzKax28rjNsYRp85h_IO_A.jpg",
-   "tags": [
-    "Sportsnyheter",
-    "Skiskyting"
-   ],
-   "published": "2026-12-10T14:12:43.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Sport",
-   "points": 2,
-   "matched": [
-    "vant",
-    "seier"
    ]
   }
  ]
