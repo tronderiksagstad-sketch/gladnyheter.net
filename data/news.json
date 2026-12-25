@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T06:08:53.100Z",
+ "generated": "2026-12-25T13:54:24.966Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwm1ztraM6Xzh7KWKvv\"}",
- "scanned": 442,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiNZFvqjD2JJMsqrLaY1q\"}",
+ "scanned": 437,
  "items": [
   {
    "title": "Julestorm i USA: Reddet ut med kajakk",
@@ -52,18 +52,18 @@
    "image": "https://www.cdn.tv2.no/images/?imageId=19562457&panoy=0&panox=0&panow=100&panoh=100&heightx=0&heightw=100&heighth=100&heighty=0&width=480",
    "tags": [
     "Nyheter",
-    "bryllup",
-    "nyheter",
-    "sosiale-medier",
     "kristendom",
-    "religion",
     "lille-julaften",
     "jul",
     "innenriks",
     "gardermoen",
     "forhold",
     "flyplass",
-    "bryllupsfest"
+    "bryllupsfest",
+    "bryllup",
+    "nyheter",
+    "sosiale-medier",
+    "religion"
    ],
    "published": "2026-12-24T18:58:28.000Z",
    "source": "TV 2",
@@ -104,8 +104,8 @@
    "url": "https://www.nrk.no/artikkel/flere-vender-tilbake-til-julegudstjenestene-viktig-a-bevare-tradisjonen-1536892",
    "image": "https://gfx.nrk.no/RnMwVPkYFxKOQ50kE6q8AQPjAEcOCctkK5ignUdyR4Ow.jpg",
    "tags": [
-    "Den norske kirke",
     "Jul",
+    "Den norske kirke",
     "Tradisjoner",
     "Bodø"
    ],
@@ -386,8 +386,8 @@
    ],
    "published": "2026-12-21T18:58:10.000Z",
    "source": "NRK",
-   "region": null,
-   "category": "Sport",
+   "region": "Innlandet",
+   "category": "Lokalt",
    "points": 2,
    "matched": [
     "reddet"
@@ -1068,67 +1068,6 @@
    "category": "Lokalt",
    "points": 2,
    "matched": [
-    "hedret"
-   ]
-  },
-  {
-   "title": "Reiselivet jublar over Viking-eventyret: – Verd hundrevis av millionar",
-   "summary": "Viking sitt fotballeventyr i Europa er tidenes pasning til reiselivet i Stavanger-regionen, ifølge reiselivssjef. Nå blir det jobba for fleire flyruter.",
-   "url": "https://www.nrk.no/rogaland/region-stavanger-jublar-over-vikings-meisterliga-eventyr-_-jobbar-for-fleire-flyruter-1.18086972",
-   "image": "https://gfx.nrk.no/ASQSx4eDFEyWgfvZPfDVdwXvYZ1d0dfx8lN-jodkrixA.jpg",
-   "tags": [
-    "Reiseliv og turisme",
-    "Mesterligaen",
-    "Viking FK",
-    "Rogaland"
-   ],
-   "published": "2026-12-11T10:51:19.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Sport",
-   "points": 4,
-   "matched": [
-    "tidenes",
-    "jubl"
-   ]
-  },
-  {
-   "title": "Reiselivet jublar over Viking-eventyret: – Verd hundrevis av millionar",
-   "summary": "Viking sitt fotballeventyr i Europa er tidenes pasning til reiselivet i Stavanger-regionen, ifølge reiselivssjef. Nå blir det jobba for fleire flyruter.",
-   "url": "https://www.nrk.no/reiselivet-jublar-over-viking-eventyret-verd-hundrevis-av-millionar-1.18086972",
-   "image": "https://gfx.nrk.no/ASQSx4eDFEyWgfvZPfDVdwXvYZ1d0dfx94h680ue9VLg.jpg",
-   "tags": [
-    "Reiseliv",
-    "Viking FK",
-    "Mesterligaen",
-    "Stavanger"
-   ],
-   "published": "2026-12-11T10:51:19.000Z",
-   "source": "NRK",
-   "region": "Rogaland",
-   "category": "Lokalt",
-   "points": 4,
-   "matched": [
-    "tidenes",
-    "jubl"
-   ]
-  },
-  {
-   "title": "Klæbo høstet ny pris etter OL-sesongen – ble årets sportsnavn",
-   "summary": "Prisene og nominasjonene fortsetter å ramle inn for Johannes Høsflot Klæbo på tampen av året.\r\nKlæbos seks gull av seks mulige i OL i Italia har satt sine spor.\r\nSent torsdag kveld ble han hedret med prisen «International Sports Star of the Year» i regi av britiske The Sporting Club.\r\nOffentliggjøringen skjedde på Royal Lancaster Hotel i London, og Klæbo var med på videolink fra hotellrommet sitt i Davos.\r\nDer skal han gå lagsprint i verdenscupen sammen med Lars Heggen senere fredag. Selve prisen fikk han tilsendt i posten, og den ankom Trondheim dagen før avreisen til Davos.\r\nThe Sporting Club er en organisasjon og et nettverk for britisk sportsbusiness. Rundt 500 medlemmer og gjester var på plass under prisutdelingen.\r\n– Det er artig å bli tildelt prisen. Det er alltid gøy å bli satt pris på, selv om jeg ikke får tid til å være til stede på alt. Nå er det jo full sesong for min del, sier Klæbo til NTB.\r\nNylig gikk Byåsen-løperen glipp av den gjeve ANOC-prisen som beste mannlige vinterolympier i 2026.\r\nKlæbo ble kåret til å få prisen fra forbundet av nasjonale olympiske komiteer, men ble likevel ikke tildelt den siden han ikke kunne dra til Hongkong for å motta den midt i sesongen og med pågående verdenscuprenn både i Trondheim og Sveits.\r\n(NTB)",
-   "url": "https://www.nrk.no/sport/klaebo-hostet-ny-pris-etter-ol-sesongen-_-ble-arets-sportsnavn-1.18095897",
-   "image": "https://gfx.nrk.no/uHjx4r9dL9UaE_NFqoZEFQfE9G63hVRk3XD-bRFD9FJA.jpg",
-   "tags": [
-    "Sportsnyheter",
-    "Langrenn"
-   ],
-   "published": "2026-12-11T06:42:43.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Sport",
-   "points": 4,
-   "matched": [
-    "gull ",
     "hedret"
    ]
   }
