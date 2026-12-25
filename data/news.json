@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T23:29:19.718Z",
+ "generated": "2026-12-25T06:08:53.100Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMRHq4qfR8mxfGkvkBnk\"}",
- "scanned": 441,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiMwm1ztraM6Xzh7KWKvv\"}",
+ "scanned": 442,
  "items": [
   {
    "title": "Julestorm i USA: Reddet ut med kajakk",
@@ -1130,28 +1130,6 @@
    "matched": [
     "gull ",
     "hedret"
-   ]
-  },
-  {
-   "title": "Equinor med dobbelt så mange funn som ventet: – Det er ikke nok",
-   "summary": "Equinor jubler for flere funn enn ventet i år. Men ifølge energianalytiker er funnene for små hvis bransjen skal fortsette den høye produksjonen.",
-   "url": "https://www.nrk.no/artikkel/equinor-med-dobbelt-sa-mange-funn-som-ventet-det-er-ikke-nok-1535387",
-   "image": "https://gfx.nrk.no/LNMSn4gct1af7DUPapqXwgaKuvZMU2jaLvSCnYhyi84A.jpg",
-   "tags": [
-    "Oljeutvinning",
-    "Equinor",
-    "Oljeindustrien",
-    "Gass",
-    "Energi",
-    "Rogaland"
-   ],
-   "published": "2026-12-11T04:44:12.000Z",
-   "source": "NRK",
-   "region": "Rogaland",
-   "category": "Lokalt",
-   "points": 2,
-   "matched": [
-    "jubl"
    ]
   }
  ]
