@@ -1,9 +1,28 @@
 {
- "generated": "2026-12-26T18:09:04.140Z",
+ "generated": "2026-12-26T21:54:24.413Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQnVAUuW7ZHE3tGaaimj\"}",
- "scanned": 445,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiR5fr5uWJe3EatZnaTi9\"}",
+ "scanned": 447,
  "items": [
+  {
+   "title": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
+   "summary": "Kong Haakon er imponert over måten datteren har håndtert sin nye kongelige rolle på.",
+   "url": "https://www.nrk.no/artikkel/kong-haakon-om-kronprinsesse-ingrid-alexandra-stolt-av-henne-1536069",
+   "image": "https://gfx.nrk.no/2zdKpXI2GRCMy6DCYfGfawt_DQcaepYd-zfEhWKmSydQ.jpg",
+   "tags": [
+    "Kongefamilien",
+    "Kong Haakon VIII",
+    "Kronprinsesse Ingrid Alexandra"
+   ],
+   "published": "2026-12-26T20:06:21.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "stolt"
+   ]
+  },
   {
    "title": "Kvinne i 20-årene reddet av håndsignal",
    "summary": "Mannen torturerte kjæresten på grusomme måter.",
@@ -324,8 +343,8 @@
    ],
    "published": "2026-12-22T19:42:09.000Z",
    "source": "NRK",
-   "region": null,
-   "category": "Vitenskap",
+   "region": "Vestfold",
+   "category": "Lokalt",
    "points": 2,
    "matched": [
     "gull "
@@ -906,26 +925,6 @@
     "seier",
     "klarte",
     "mestret"
-   ]
-  },
-  {
-   "title": "VAR-drama da City avga nye poeng: – Det går bare ikke",
-   "summary": "– Alle som ser på dette sier nok bare «godkjenn det», for det første er det helt uskarpt. Det er som om vi er tilbake i 1986. Hva har skjedd med bildet? Du kan ikke annullere dette målet basert på det der, det går bare ikke, reagerer Manchester United-legenden Gary Neville som Sky Sports-ekspert.\r\n– Det vil jeg ikke være med på – om det der er nok til å blåse frispark på Marc Guehi, kommenterte Viaplay-ekspert Tor-Ole Skullerud.\r\nI flere minutter hadde Etihad Stadium og TV-seerne ventet på en avklaring fra VAR om Manchester Citys 3-3-utligning mot Chelsea.\r\nEn situasjon med City-stopper Guehi i forkant av scoringen ble grundig undersøkt.\r\nBønnene ble hørt.\r\nScoringen, der Chelseas Levi Colwill var sist på ballen, ble stående – og ble kampens siste.\r\nDet var andre gang på kort tid at spillerne og publikum måtte smøre seg med tålmodighet.\r\nOgså da Cole Palmer sendte Chelsea i ledelsen 3-2, gikk det flere minutter før scoringen ble godkjent.\r\n– At de (i VAR-rommet) har noen vanskelige beslutninger å ta, er ingen tvil om, men jeg mener de gjør riktig i begge to, konkluderte Skullerud.\r\nErling Braut Haaland hadde tidligere i omgangen innledet det som så ut til å bli en snuoperasjon for vertene etter pause. Med scoringen klatret han opp på delt 19. plass med Nicolas Anelka på tidenes toppscorerliste i Premier League.\r\nPå overtid misset han også en gigantisk sjanse som kunne sikret City seieren.\r\n– Han kommer ikke til å sove på grunn av den, sier Viaplay-ekspert Bojan Djordjic.\r\nEtter full pott på de syv første serierundene har Manchester-klubben vunnet bare én av sine åtte siste ligakamper og tatt syv av 24 mulige poeng.\r\nSøndag kan serieleder Arsenal øke forspranget ytterligere. Martin Ødegaard og co. tar imot Bournemouth klokken 15.",
-   "url": "https://www.nrk.no/sport/var-drama-da-city-avga-nye-poeng_-_-det-gar-bare-ikke-1.18096376",
-   "image": "https://gfx.nrk.no/p1F9S2l3m_azn2vlaDdmoA3dFODmJORYpXbbYmDZ_Efw.jpg",
-   "tags": [
-    "Sportsnyheter",
-    "Manchester City",
-    "Chelsea FC"
-   ],
-   "published": "2026-12-12T19:34:25.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
-   "points": 3,
-   "matched": [
-    "tidenes",
-    "seier"
    ]
   }
  ]
