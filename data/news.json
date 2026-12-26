@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T05:58:13.292Z",
+ "generated": "2026-12-26T13:12:48.932Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPpkvjbF7noQbyRjVYka\"}",
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiQPtwfiBHLeywi4sNYqo\"}",
  "scanned": 441,
  "items": [
   {
@@ -1030,54 +1030,6 @@
     "sensasjon",
     "vant",
     "seier"
-   ]
-  },
-  {
-   "title": "Gåvepapir skapar trøbbel for gjenvinninga",
-   "summary": "Innpakningspapir kan innehalde store mengder leire, farge og glitter. Feilsortering i jula skapar trøbbel for dei som skal gi bosset vårt nytt liv.",
-   "url": "https://www.nrk.no/artikkel/gavepapir-skapar-trobbel-for-gjenvinninga-1534889",
-   "image": "https://gfx.nrk.no/NqH7G5NNPCdZohwRKTYjOg1_D7l-lQGLSEcdV-WP2Qeg.jpg",
-   "tags": [
-    "Avfallshåndtering",
-    "Jul",
-    "Søppel",
-    "Gjenbruk",
-    "Julehandel",
-    "Miljøvern",
-    "Vestland"
-   ],
-   "published": "2026-12-12T07:19:22.000Z",
-   "source": "NRK",
-   "region": "Vestland",
-   "category": "Lokalt",
-   "points": 3,
-   "matched": [
-    "gåve",
-    "nytt "
-   ]
-  },
-  {
-   "title": "Gåvepapir skaper trøbbel for gjenvinninga",
-   "summary": "Innpakningspapir kan innehalde store mengder leire, farge og glitter. Feilsortering i jula skaper trøbbel for dei som skal gi bosset vårt nytt liv.",
-   "url": "https://www.nrk.no/artikkel/gavepapir-skaper-trobbel-for-gjenvinninga-1534889",
-   "image": "https://gfx.nrk.no/NqH7G5NNPCdZohwRKTYjOg1_D7l-lQGLSEcdV-WP2Qeg.jpg",
-   "tags": [
-    "Avfallshåndtering",
-    "Jul",
-    "Søppel",
-    "Gjenbruk",
-    "Julehandel",
-    "Miljøvern",
-    "Vestland"
-   ],
-   "published": "2026-12-12T07:19:22.000Z",
-   "source": "NRK",
-   "region": "Vestland",
-   "category": "Lokalt",
-   "points": 3,
-   "matched": [
-    "gåve",
-    "nytt "
    ]
   }
  ]
