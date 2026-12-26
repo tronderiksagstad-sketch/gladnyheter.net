@@ -1,9 +1,33 @@
 {
- "generated": "2026-12-25T19:52:57.596Z",
+ "generated": "2026-12-26T00:03:56.034Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiP2bxYP3nuWWWmo2qyUv\"}",
- "scanned": 437,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPMjudvxPe5BVVDT9rgv\"}",
+ "scanned": 440,
  "items": [
+  {
+   "title": "Kvinne i 20-årene reddet av håndsignal",
+   "summary": "Mannen torturerte kjæresten på grusomme måter.",
+   "url": "https://www.tv2.no/a/19564906",
+   "image": "https://www.cdn.tv2.no/images/?imageId=19565046&width=480",
+   "tags": [
+    "Nyheter",
+    "slough",
+    "nyheter",
+    "handsignal",
+    "thames-valley-politiet",
+    "vold-i-naere-relasjoner",
+    "utenriks",
+    "partnervold"
+   ],
+   "published": "2026-12-25T20:32:40.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "reddet"
+   ]
+  },
   {
    "title": "Fremdeles 22 gaver uten kjente eiere",
    "summary": "Vet du hvem «Tante Bøbbøl» er? Da har Posten en gave til deg fra henne.",
