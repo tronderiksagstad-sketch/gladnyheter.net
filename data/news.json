@@ -1,9 +1,72 @@
 {
- "generated": "2026-12-27T08:53:30.332Z",
+ "generated": "2026-12-27T16:15:30.502Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiRww2pZULNamRj9pJe1E\"}",
- "scanned": 448,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSXdko8R6dPjgHopqmDU\"}",
+ "scanned": 449,
  "items": [
+  {
+   "title": "Norske Cor Dekker med mirakel i dart-VM: – Jeg har ikke ord",
+   "summary": "Med en overbevisende seier mot nederlandske Kevin Doets tok Cor Dekker seg nok en gang videre i VM i dart.",
+   "url": "https://www.nrk.no/artikkel/norske-cor-dekker-med-mirakel-i-dart-vm-jeg-har-ikke-ord-1536992",
+   "image": "https://gfx.nrk.no/toqc1u07C-JP9PQJvT1f1gAuV_M_wzKryh-hHMjG7P5A.jpg",
+   "tags": [
+    "Sport",
+    "Idrett",
+    "Idrettsarrangementer"
+   ],
+   "published": "2026-12-27T14:07:46.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "seier",
+    "mirakel"
+   ]
+  },
+  {
+   "title": "Inviterer til bryllup med 500 gjester – men brudeparet mangler",
+   "summary": "Et par får gifte seg helt gratis i januar, men psykologen ber søkerne tenke seg godt om.",
+   "url": "https://www.tv2.no/a/19566062",
+   "image": "https://www.cdn.tv2.no/images/?imageId=6112284&panoy=0&panow=100&panoh=100&panox=0&heightx=0&heightw=100&heighth=100&heighty=0&width=480",
+   "tags": [
+    "Nyheter",
+    "innenriks",
+    "nyheter"
+   ],
+   "published": "2026-12-27T13:29:17.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "bryllup"
+   ]
+  },
+  {
+   "title": "Fikk gave fra ukjent nisse",
+   "summary": "I årrekker har utvalgte beboere i Kolbotn fått mystiske gaver til jul. Denne gangen var det Magnar Müller Perstølen som sto øverst på nissens liste.",
+   "url": "https://www.tv2.no/a/19566606",
+   "image": "https://www.cdn.tv2.no/images/?imageId=19566678&panoy=16.71&panow=100&panoh=59.37&panox=0&heightw=100&heighth=59.37&heighty=16.71&heightx=0&width=480",
+   "tags": [
+    "Nyheter",
+    "julenissen",
+    "kolbotn",
+    "jul",
+    "innenriks",
+    "nyheter",
+    "mysterium",
+    "julegaver"
+   ],
+   "published": "2026-12-27T10:35:20.000Z",
+   "source": "TV 2",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "gave "
+   ]
+  },
   {
    "title": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
    "summary": "Kong Haakon er imponert over måten datteren har håndtert sin nye kongelige rolle på.",
