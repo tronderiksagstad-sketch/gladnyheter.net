@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T16:15:30.502Z",
+ "generated": "2026-12-27T20:46:16.658Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSXdko8R6dPjgHopqmDU\"}",
- "scanned": 449,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiStH7XAwmYiXH8Vzot52\"}",
+ "scanned": 447,
  "items": [
   {
    "title": "Norske Cor Dekker med mirakel i dart-VM: – Jeg har ikke ord",
@@ -26,7 +26,7 @@
   },
   {
    "title": "Inviterer til bryllup med 500 gjester – men brudeparet mangler",
-   "summary": "Et par får gifte seg helt gratis i januar, men psykologen ber søkerne tenke seg godt om.",
+   "summary": "Ett par får gifte seg helt gratis i januar, men psykologen ber søkerne tenke seg godt om.",
    "url": "https://www.tv2.no/a/19566062",
    "image": "https://www.cdn.tv2.no/images/?imageId=6112284&panoy=0&panow=100&panoh=100&panox=0&heightx=0&heightw=100&heighth=100&heighty=0&width=480",
    "tags": [
@@ -268,7 +268,7 @@
    ]
   },
   {
-   "title": "Her kan du sjå Jul på Dyredilla",
+   "title": "Her kan du sjå «Jul på Dyredilla»",
    "summary": "Barne-tv-programmet frå Tromsø feirar julaftan med eit reinsdyr på besøk.",
    "url": "https://www.nrk.no/artikkel/her-kan-du-sja-jul-pa-dyredilla-1536884",
    "image": "https://gfx.nrk.no/sG4aczac4Pf5dFmkz_dG5QZmPEwzhCNrWEhPEnG7NbUg.jpg",
@@ -874,120 +874,6 @@
    "matched": [
     "sensasjon",
     "lykke"
-   ]
-  },
-  {
-   "title": "Gullfesten i Bodø: Her feirer heltene med supporterne",
-   "summary": "Bodø/Glimt-spillerne feirer seriegullet sammen med supporterne.",
-   "url": "https://www.nrk.no/artikkel/gullfesten-i-bodo-her-feirer-heltene-med-supporterne-1535880",
-   "image": "https://gfx.nrk.no/IkVxITFz_f88_D2crNbjhASFHw4mKOMa3l5pLUeqYMrg.jpg",
-   "tags": [
-    "Bodø/Glimt",
-    "Eliteserien",
-    "Fotball",
-    "Sport",
-    "Bodø"
-   ],
-   "published": "2026-12-13T20:04:57.000Z",
-   "source": "NRK",
-   "region": "Nordland",
-   "category": "Lokalt",
-   "points": 2,
-   "matched": [
-    "feirer"
-   ]
-  },
-  {
-   "title": "Kornelia (8) overrasket av Glimt-profil: – Den fineste gaven",
-   "summary": "– Supporterne betyr alt, sier Jens Petter Hauge.",
-   "url": "https://www.nrk.no/artikkel/kornelia-8-overrasket-av-glimt-profil-den-fineste-gaven-1535867",
-   "image": "https://gfx.nrk.no/lWgg4fOdNcyieA5u-j-Uwg-jTWwfCdE7W17Gu9AK0Obg.jpg",
-   "tags": [
-    "Bodø/Glimt",
-    "Eliteserien",
-    "Fotball",
-    "Bodø",
-    "Sarpsborg"
-   ],
-   "published": "2026-12-13T18:55:38.000Z",
-   "source": "NRK",
-   "region": "Østfold",
-   "category": "Lokalt",
-   "points": 2,
-   "matched": [
-    "overrasket"
-   ]
-  },
-  {
-   "title": "Kristiansund berga plassen – HamKam må spele kvalik",
-   "summary": "",
-   "url": "https://www.nrk.no/artikkel/kristiansund-berga-plassen-hamkam-ma-spele-kvalik-1535711",
-   "image": "https://gfx.nrk.no/RKPNG5aLKcom5RQJmhz1YApyC4CNIfGIN-Bn0nkrmkdw.jpg",
-   "tags": [],
-   "published": "2026-12-13T18:05:25.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
-   "points": 2,
-   "matched": [
-    "berga"
-   ]
-  },
-  {
-   "title": "Bodø/Glimt er seriemester – se blinkskuddene fra festkvelden",
-   "summary": "Bitende kulde, spenning og nerve. Et fullsatt Aspmyra kunne til slutt slippe jubelen løs for et nytt seriegull.",
-   "url": "https://www.nrk.no/artikkel/bodo-glimt-er-seriemester-se-blinkskuddene-fra-festkvelden-1535857",
-   "image": "https://gfx.nrk.no/DrybnaTA9JbLEcVthmCYtQllAaywIFbEsz29iFkxfi1g.jpg",
-   "tags": [
-    "Bodø/Glimt",
-    "Eliteserien",
-    "Bodø"
-   ],
-   "published": "2026-12-13T17:55:47.000Z",
-   "source": "NRK",
-   "region": "Nordland",
-   "category": "Lokalt",
-   "points": 3,
-   "matched": [
-    "jubel",
-    "nytt "
-   ]
-  },
-  {
-   "title": "Bodø/Glimt seriemestre igjen: – Tidenes sesong",
-   "summary": "Viking presset Bodø/Glimt til døra, men Glimt gjorde til slutt jobben og sikret seg sitt femte seriegull.",
-   "url": "https://www.nrk.no/sport/eliteserien-2026_-bodo_glimt-seriemestre-igjen-1.18096510",
-   "image": "https://gfx.nrk.no/aKoBFLC5HW0Ekkvn2jO-5AhgmT2SnBK5bVpF0_EVynQw.jpg",
-   "tags": [],
-   "published": "2026-12-13T17:55:39.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Sport",
-   "points": 2,
-   "matched": [
-    "tidenes"
-   ]
-  },
-  {
-   "title": "Nedtur for Lindvik – offer for vinden i Tyskland",
-   "summary": "Marius Lindvik klarte ikke å følge opp lørdagens seier i Titisee-Neustadt. Han klarte ikke å ta seg til 2. omgang.\r\nNordmannen måtte hoppe under vanskelige forhold som sistemann i første omgang. Like før hadde japaneren Ryoyu Kobayashi hoppet ned til ledelse, men Lindvik mestret ikke vinden i bakken.\r\nHan landet i stedet på 116 meter og endte på 44. plass – altså et stykke unna de 30 som fikk hoppe finaleomgangen.\r\nDagen før vant Lindvik med to flotte svev på 139 og 144 meter.\r\nI søndagens konkurranse ble det mer spenning knyttet til Isak Andreas Langmo og Johann André Forfang, som var nummer fem og seks etter første omgang.\r\nDe leverte godkjent også i finaleomgangen, og til slutt ble Langmo beste nordmann på 5.-plass. Forfang ble nummer åtte.\r\nKobayashi forsvarte ledelsen fra første omgang og vant foran østerrikerne Maximilian Ortner og Raffael Zimmermann.\r\nKristoffer Eriksen Sundal og Halvor Egner Granerud ble i likhet med Lindvik slått ut i første omgang.\r\n(©NTB)",
-   "url": "https://www.nrk.no/sport/nedtur-for-lindvik-_-offer-for-vinden-i-tyskland-1.18096537",
-   "image": "https://gfx.nrk.no/e-sOXbiKczM_SMTIQu8MHQ4NQYvD8N_nubpnl07-R9WQ.jpg",
-   "tags": [
-    "Sportsnyheter",
-    "Hopp",
-    "menn"
-   ],
-   "published": "2026-12-13T16:46:27.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
-   "points": 4,
-   "matched": [
-    "vant",
-    "seier",
-    "klarte",
-    "mestret"
    ]
   }
  ]
