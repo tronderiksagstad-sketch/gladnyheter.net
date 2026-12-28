@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T20:46:16.658Z",
+ "generated": "2026-12-28T01:12:01.368Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiStH7XAwmYiXH8Vzot52\"}",
- "scanned": 447,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTEYd5AtKfUfnbVNkQ4c\"}",
+ "scanned": 446,
  "items": [
   {
    "title": "Norske Cor Dekker med mirakel i dart-VM: – Jeg har ikke ord",
@@ -854,26 +854,6 @@
    "matched": [
     "dugnad",
     "frivillig"
-   ]
-  },
-  {
-   "title": "Vil ha svar på 70 år gammel viking-gåte på Cuba",
-   "summary": "Forskere leter etter et vikingskip som kan endre historien. Lykkes de, vil det være en sensasjon.",
-   "url": "https://www.tv2.no/a/19526249",
-   "image": "https://www.cdn.tv2.no/images/?imageId=19526928&panoy=12&panox=0&panow=100&panoh=86.33&heightw=100&heighth=86.33&heighty=12&heightx=0&width=480",
-   "tags": [
-    "Nyheter",
-    "utenriks",
-    "nyheter"
-   ],
-   "published": "2026-12-13T23:59:48.000Z",
-   "source": "TV 2",
-   "region": null,
-   "category": "Samfunn",
-   "points": 3,
-   "matched": [
-    "sensasjon",
-    "lykke"
    ]
   }
  ]
