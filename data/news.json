@@ -1,9 +1,43 @@
 {
- "generated": "2026-12-28T08:13:28.795Z",
+ "generated": "2026-12-28T19:08:53.265Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiTngkWreE4CWpYAKKo1y\"}",
- "scanned": 446,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiUefZRPzDemKvqWh2LRP\"}",
+ "scanned": 450,
  "items": [
+  {
+   "title": "Historisk seier i hoppuka",
+   "summary": "Eirin Maria Kvandal vant åpningsrennet i kvinnenes tysk-østerrikske hoppuke i Oberstdorf.",
+   "url": "https://www.nrk.no/artikkel/historisk-seier-i-hoppuka-1537092",
+   "image": "https://gfx.nrk.no/mw2TIxDMNbvcc-QSmaYEzQgZbcrmjPzWgJRTXIHezCfA.jpg",
+   "tags": [
+    "Nordland"
+   ],
+   "published": "2026-12-28T15:49:27.000Z",
+   "source": "NRK",
+   "region": "Nordland",
+   "category": "Lokalt",
+   "points": 3,
+   "matched": [
+    "vant",
+    "seier",
+    "åpning"
+   ]
+  },
+  {
+   "title": "Satt ut av Carlsen-skrell: – Det er utrolig overraskende",
+   "summary": "Magnus Carlsen så ut til å ha overtaket, men en kjempetabbe ødela for nordmannen da VM-gullet glapp. Dermed må sjakkstjerna ta til takke med sølv.",
+   "url": "https://www.nrk.no/sport/ut-mot-carlsens-rivaler_-_-det-er-sa-uambisiost-1.18098636",
+   "image": "https://gfx.nrk.no/_XBT21H4PazczPMnhUjWVg_FvsIFPCSSXy99iiJ3Xaig.jpg",
+   "tags": [],
+   "published": "2026-12-28T12:25:13.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "sølv "
+   ]
+  },
   {
    "title": "Prissjokk: – Bør gripe inn",
    "summary": "Banktopp Robert Næss mener myndighetene må ta grep etter TV 2s avsløring om enorme gullpris-forskjeller.",
@@ -333,8 +367,8 @@
    ],
    "published": "2026-12-24T11:17:25.000Z",
    "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
+   "region": "Rogaland",
+   "category": "Lokalt",
    "points": 2,
    "matched": [
     "gåve"
