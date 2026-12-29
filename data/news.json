@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T11:06:20.931Z",
+ "generated": "2026-12-29T18:52:32.928Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVugMBybYY99JyeYotvM\"}",
- "scanned": 447,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWXEQFjMgK6dUGpT7TTo\"}",
+ "scanned": 446,
  "items": [
   {
    "title": "Forsker: Julelys gjør oss lykkeligere",
@@ -848,27 +848,6 @@
    "points": 2,
    "matched": [
     "hedret"
-   ]
-  },
-  {
-   "title": "Feirar 100 år med radio",
-   "summary": "",
-   "url": "https://www.nrk.no/artikkel/feirar-100-ar-med-radio-1536056",
-   "image": "https://gfx.nrk.no/Ameoobun1G6oUkcJcQ-_2wfxSjz-kCa1XSJG5idFUy4A.jpg",
-   "tags": [
-    "Radio",
-    "NRK",
-    "Kulturhistorie",
-    "Tromsø",
-    "Troms"
-   ],
-   "published": "2026-12-15T11:32:54.000Z",
-   "source": "NRK",
-   "region": "Troms",
-   "category": "Lokalt",
-   "points": 2,
-   "matched": [
-    "feira"
    ]
   }
  ]
