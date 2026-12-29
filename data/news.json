@@ -1,9 +1,29 @@
 {
- "generated": "2026-12-29T02:27:07.995Z",
+ "generated": "2026-12-29T11:06:20.931Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVE5ua7trQV2i152qYAf\"}",
- "scanned": 449,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiVugMBybYY99JyeYotvM\"}",
+ "scanned": 447,
  "items": [
+  {
+   "title": "Forsker: Julelys gjør oss lykkeligere",
+   "summary": "Johan er én av dem som slår på stortromma med julebelysningen. Psykolog og lykkeforsker Ragnhild Bang Nes forklarer hvorfor humøret stiger i takt med antall lyspærer.",
+   "url": "https://www.nrk.no/artikkel/forsker-julelys-gjor-oss-lykkeligere-1537076",
+   "image": "https://gfx.nrk.no/84Z-gZyBVU6zTrgcD8Ht8gTrzgOnqEZqCuRjljxajJxA.jpg",
+   "tags": [
+    "Jul",
+    "Finnmark",
+    "Psykologi"
+   ],
+   "published": "2026-12-29T07:47:36.000Z",
+   "source": "NRK",
+   "region": "Finnmark",
+   "category": "Lokalt",
+   "points": 3,
+   "matched": [
+    "lykkelig",
+    "lykke"
+   ]
+  },
   {
    "title": "Historisk seier i hoppuka",
    "summary": "Eirin Maria Kvandal vant åpningsrennet i kvinnenes tysk-østerrikske hoppuke i Oberstdorf.",
