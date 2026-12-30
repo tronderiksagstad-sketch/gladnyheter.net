@@ -1,14 +1,37 @@
 {
- "generated": "2026-12-30T07:57:20.648Z",
+ "generated": "2026-12-30T16:11:11.352Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiXZ5PLf3hKikyV7rzVaX\"}",
- "scanned": 446,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiYCjeXa5mRc2Zh7vJViY\"}",
+ "scanned": 450,
  "items": [
+  {
+   "title": "Tromsø solgte midtbaneprofilen Morten Bjørlo – vender tilbake til tyrkisk fotball",
+   "summary": "Morten Bjørlo forlater Tromsø og gjør comeback i tyrkisk fotball for klubben Gençlerbirligi.",
+   "url": "https://www.nrk.no/artikkel/tromso-solgte-midtbaneprofilen-morten-bjorlo-vender-tilbake-til-tyrkisk-fotball-1537266",
+   "image": "https://gfx.nrk.no/qhp-ZVnEhrpz4Cz-GUCkvgv9OcjHmnhzpB05t0RJ1o4A.jpg",
+   "tags": [
+    "Tromsø IL",
+    "Fotball",
+    "Internasjonal fotball",
+    "Eliteserien",
+    "Tyrkia",
+    "Tromsø",
+    "Sport"
+   ],
+   "published": "2026-12-30T15:04:30.000Z",
+   "source": "NRK",
+   "region": "Troms",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "vender tilbake"
+   ]
+  },
   {
    "title": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
    "summary": "Det norske darteventyret sa stopp i fjerde runde.",
    "url": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202",
-   "image": "https://gfx.nrk.no/qXYw_O4FYeWpp8N5qxBPoQcJHdSeeAuva13L4Q1wWwnQ.jpg",
+   "image": "https://gfx.nrk.no/qXYw_O4FYeWpp8N5qxBPoQtOIeXfCt4Mx6ase-jm3UIg.jpg",
    "tags": [
     "Dart",
     "Sport",
@@ -866,26 +889,6 @@
    "points": 2,
    "matched": [
     "glad "
-   ]
-  },
-  {
-   "title": "Start-legenden hedret: Ruthford Pedersen fikk idrettspris",
-   "summary": "Erik Ruthford Pedersen (80) er tildelt Kristiansand kommunes idrettspris for sitt mangeårige engasjement i Idrettsklubben Start.",
-   "url": "https://www.nrk.no/start-legenden-hedret-ruthford-pedersen-fikk-idrettspris-1.18097116",
-   "image": "https://gfx.nrk.no/Cjrhelw4sXKCUGu6INmCsAszck_vHYQ-y3PuN3tcP5cw.jpg",
-   "tags": [
-    "IK Start",
-    "Fotball",
-    "Idrett",
-    "Kristiansand"
-   ],
-   "published": "2026-12-16T10:42:41.000Z",
-   "source": "NRK",
-   "region": "Sørlandet",
-   "category": "Lokalt",
-   "points": 2,
-   "matched": [
-    "hedret"
    ]
   }
  ]
