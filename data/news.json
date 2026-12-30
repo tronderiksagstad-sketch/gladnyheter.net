@@ -1,9 +1,47 @@
 {
- "generated": "2026-12-29T18:52:32.928Z",
+ "generated": "2026-12-30T00:43:20.911Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWXEQFjMgK6dUGpT7TTo\"}",
- "scanned": 446,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiWyyyK4KBiAaH5cGknwZ\"}",
+ "scanned": 448,
  "items": [
+  {
+   "title": "Sensasjonen presset verdenseneren: – Han har hatt en fantastisk turnering",
+   "summary": "Det norske darteventyret sa stopp i fjerde runde.",
+   "url": "https://www.nrk.no/artikkel/sensasjonen-presset-verdenseneren-han-har-hatt-en-fantastisk-turnering-1537202",
+   "image": "https://gfx.nrk.no/qXYw_O4FYeWpp8N5qxBPoQcJHdSeeAuva13L4Q1wWwnQ.jpg",
+   "tags": [
+    "Dart",
+    "Sport",
+    "Idrett"
+   ],
+   "published": "2026-12-29T22:57:12.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 4,
+   "matched": [
+    "sensasjon",
+    "fantastisk"
+   ]
+  },
+  {
+   "title": "Tidligere trener tror Kvandal kan vinne hoppuka: – Må være litt tøff i trynet",
+   "summary": "Én seier i lomma og tre renn igjen. Tidligere trener tror Eirin Kvandal har det som skal til for å ta hjem sammenlagtseieren.",
+   "url": "https://www.nrk.no/artikkel/tidligere-trener-tror-kvandal-kan-vinne-hoppuka-ma-vare-litt-toff-i-trynet-1537188",
+   "image": "https://gfx.nrk.no/hw2GjW1kehpUJL5vctO1QgTYXU2sLi4rDB70fcJJgt3w.jpg",
+   "tags": [
+    "Nordland"
+   ],
+   "published": "2026-12-29T19:52:22.000Z",
+   "source": "NRK",
+   "region": "Nordland",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "vinn",
+    "seier"
+   ]
+  },
   {
    "title": "Forsker: Julelys gjør oss lykkeligere",
    "summary": "Johan er én av dem som slår på stortromma med julebelysningen. Psykolog og lykkeforsker Ragnhild Bang Nes forklarer hvorfor humøret stiger i takt med antall lyspærer.",
