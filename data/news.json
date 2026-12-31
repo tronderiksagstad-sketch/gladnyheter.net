@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T02:45:59.230Z",
+ "generated": "2026-12-31T11:02:55.290Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZ39HhCgPrUdxgYiCGFk\"}",
- "scanned": 451,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZh3CYtsKi9wCT3Goaux\"}",
+ "scanned": 450,
  "items": [
   {
    "title": "Tromsø solgte midtbaneprofilen Morten Bjørlo – vender tilbake til tyrkisk fotball",
@@ -844,48 +844,6 @@
    "source": "NRK",
    "region": null,
    "category": "Samfunn",
-   "points": 2,
-   "matched": [
-    "glad "
-   ]
-  },
-  {
-   "title": "Satt ut av Haalands nisse-stunt: – Han mistet det fullstendig",
-   "summary": "Da superstjerna gjentok fjorårets julespøk, var det spesielt én reaksjon som overrasket ham stort.",
-   "url": "https://www.nrk.no/artikkel/satt-ut-av-haalands-nisse-stunt-han-mistet-det-fullstendig-1536290",
-   "image": "https://gfx.nrk.no/ezxgiDNaIQB5KliSIonv-wD-wMXPo6ScVi15tHCN6kcg.jpg",
-   "tags": [
-    "Erling Braut Haaland",
-    "Jul",
-    "Sosiale medier",
-    "Humor",
-    "Manchester City"
-   ],
-   "published": "2026-12-17T10:30:48.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
-   "points": 2,
-   "matched": [
-    "overrasket"
-   ]
-  },
-  {
-   "title": "Snur tannlegekrisa i bygda: – Glad for at vi endeleg får open tannklinikk",
-   "summary": "Private tannlegar skal ta eit større løft innan det offentlege tannhelsetilbodet i Agder, spesielt i distrikta. Åmli er først ut.",
-   "url": "https://www.nrk.no/artikkel/snur-tannlegekrisa-i-bygda-glad-for-at-vi-endeleg-far-open-tannklinikk-1536186",
-   "image": "https://gfx.nrk.no/SPc65DmWHvqm_E_HrolmEwAAGS5qb4F9gmBRxcoPqu3g.jpg",
-   "tags": [
-    "Tannhelse",
-    "Distriktspolitikk",
-    "Fylkespolitikk",
-    "Helse",
-    "Åmli"
-   ],
-   "published": "2026-12-17T05:00:00.000Z",
-   "source": "NRK",
-   "region": "Sørlandet",
-   "category": "Lokalt",
    "points": 2,
    "matched": [
     "glad "
