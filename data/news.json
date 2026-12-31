@@ -1,9 +1,65 @@
 {
- "generated": "2026-12-31T11:02:55.290Z",
+ "generated": "2026-12-31T18:49:23.644Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZh3CYtsKi9wCT3Goaux\"}",
- "scanned": 450,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiaJcJpvfopbsNw86N3M3\"}",
+ "scanned": 449,
  "items": [
+  {
+   "title": "Årets idrettsøyeblikk – hva husker du best?",
+   "summary": "Medaljer, roing, tårer og jubel. 2026 hadde stort sett alt.",
+   "url": "https://www.nrk.no/artikkel/arets-idrettsoyeblikk-hva-husker-du-best-1535862",
+   "image": "https://gfx.nrk.no/V1lbxBSkhf8NDdtBgfn1GwLgXxumTj7IJZ4zCS1HoxNw.jpg",
+   "tags": [
+    "Sport"
+   ],
+   "published": "2026-12-31T16:08:07.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "jubel"
+   ]
+  },
+  {
+   "title": "Slik feires nyttårsaften bare ett sted i hele Norge",
+   "summary": "Glem finstasen, i Manndalen skremmer de bort onde ånder med tang, reinhorn og gamle lampeskjermer. 13 år etter at NRK møtte Signe som barn, er hun fortsatt like glad i tradisjonen.",
+   "url": "https://www.nrk.no/artikkel/slik-feires-nyttarsaften-bare-ett-sted-i-hele-norge-1537194",
+   "image": "https://gfx.nrk.no/N1FU8XU9K9vcjMZiEmKclAVFIHhT6QlqiMCeTvgI6efw.jpg",
+   "tags": [
+    "Nyttårsaften",
+    "Tradisjoner",
+    "Samisk kultur",
+    "Gjenbruk",
+    "Kåfjord"
+   ],
+   "published": "2026-12-31T13:33:36.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "glad "
+   ]
+  },
+  {
+   "title": "Slik feirer verden nyttår",
+   "summary": "Nyttårsgleden sprer seg fra øst til vest.",
+   "url": "https://www.nrk.no/artikkel/slik-feirer-verden-nyttar-1537300",
+   "image": "https://gfx.nrk.no/tDiUtoAYGCs1H-d-DlXEJQFqqqinek8NPZTuS0Z8O99w.jpg",
+   "tags": [
+    "Nyttårsaften",
+    "Tradisjoner"
+   ],
+   "published": "2026-12-31T13:23:40.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "feirer"
+   ]
+  },
   {
    "title": "Tromsø solgte midtbaneprofilen Morten Bjørlo – vender tilbake til tyrkisk fotball",
    "summary": "Morten Bjørlo forlater Tromsø og gjør comeback i tyrkisk fotball for klubben Gençlerbirligi.",
