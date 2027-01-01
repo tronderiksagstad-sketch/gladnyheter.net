@@ -1,9 +1,29 @@
 {
- "generated": "2027-01-01T00:42:27.483Z",
+ "generated": "2027-01-01T08:26:15.824Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiamXoUcSG9p413Eou6Uh\"}",
- "scanned": 449,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibNuG8t6J4WWYPVTZKFE\"}",
+ "scanned": 451,
  "items": [
+  {
+   "title": "No kan du stemme på årets idrettsnamn i Noreg",
+   "summary": "21 kandidatar, kven er din favoritt?",
+   "url": "https://www.nrk.no/artikkel/no-kan-du-stemme-pa-arets-idrettsnamn-i-noreg-1536207",
+   "image": "https://gfx.nrk.no/KA-70zPSh4O5F7PrKdAn5QsXwlnp3fJmOgSzQt160FuA.jpg",
+   "tags": [
+    "Sport",
+    "Idrett",
+    "Dugnad",
+    "Kultur"
+   ],
+   "published": "2027-01-01T05:00:00.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "dugnad"
+   ]
+  },
   {
    "title": "Årets idrettsøyeblikk – hva husker du best?",
    "summary": "Medaljer, roing, tårer og jubel. 2026 hadde stort sett alt.",
