@@ -1,9 +1,56 @@
 {
- "generated": "2027-01-01T08:26:15.824Z",
+ "generated": "2027-01-01T17:28:59.097Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibNuG8t6J4WWYPVTZKFE\"}",
- "scanned": 451,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cic6HbWc4UZ2PPosGykEt\"}",
+ "scanned": 439,
  "items": [
+  {
+   "title": "Ti år gamle Farez rydder opp etter nyttårsaften",
+   "summary": "Mens andre sover ut bakrusen, rydder det lille trossamfunnet søppel i hele Norge.",
+   "url": "https://www.nrk.no/artikkel/ti-ar-gamle-farez-rydder-opp-etter-nyttarsaften-1537372",
+   "image": "https://gfx.nrk.no/-pxaG_Z7Q5YFj0bZJSt8qAP7JqbZtwN4G7MTxJ_OKtdw.jpg",
+   "tags": [
+    "Søppel",
+    "Nyttårsaften",
+    "Dugnad",
+    "Islam",
+    "Frivillighet",
+    "Tradisjoner",
+    "Oslo",
+    "Kristiansand"
+   ],
+   "published": "2027-01-01T12:43:25.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Samfunn",
+   "points": 3,
+   "matched": [
+    "dugnad",
+    "frivillig"
+   ]
+  },
+  {
+   "title": "Harald vart nyttårsbarn i Vest: – Fekk sjå fyrverkeriet mellom riene",
+   "summary": "Vesle Harald kom til verda på Kvinneklinikken på Haukeland klokka 01.37 første nyttårsdag. Dermed er han den første vestlendingen fødd i 2027.",
+   "url": "https://www.nrk.no/artikkel/harald-vart-nyttarsbarn-i-vest-fekk-sja-fyrverkeriet-mellom-riene-1537367",
+   "image": "https://gfx.nrk.no/n2OkgULsIrD3LDT78J01dgyQxpshgai2cKW_YFYIRRcw.jpg",
+   "tags": [
+    "Fødsel",
+    "Nyttårsaften",
+    "Bergen",
+    "Vestland",
+    "Helse Vest",
+    "Rogaland"
+   ],
+   "published": "2027-01-01T10:05:58.000Z",
+   "source": "NRK",
+   "region": "Rogaland",
+   "category": "Lokalt",
+   "points": 2,
+   "matched": [
+    "fødd"
+   ]
+  },
   {
    "title": "No kan du stemme på årets idrettsnamn i Noreg",
    "summary": "21 kandidatar, kven er din favoritt?",
@@ -19,6 +66,40 @@
    "source": "NRK",
    "region": null,
    "category": "Samfunn",
+   "points": 2,
+   "matched": [
+    "dugnad"
+   ]
+  },
+  {
+   "title": "No kan du stemme på årets idrettsnamn under «Idrettsgallaen»",
+   "summary": "21 kandidatar, kven er din favoritt?",
+   "url": "https://www.nrk.no/artikkel/no-kan-du-stemme-pa-arets-idrettsnamn-under-idrettsgallaen-1536207",
+   "image": "https://gfx.nrk.no/KA-70zPSh4O5F7PrKdAn5QsXwlnp3fJmOgSzQt160FuA.jpg",
+   "tags": [
+    "Idrettsgallaen",
+    "Idrett",
+    "Dugnad",
+    "Kultur",
+    "Sport",
+    "Fotballandslaget",
+    "Friidrett",
+    "Langrenn",
+    "Hopp",
+    "OL",
+    "Fotball",
+    "Bodø/Glimt",
+    "Sjakk",
+    "Skiskyting",
+    "Skøyter",
+    "Ski-VM",
+    "Ishockey",
+    "Paralympics"
+   ],
+   "published": "2027-01-01T05:00:00.000Z",
+   "source": "NRK",
+   "region": null,
+   "category": "Sport",
    "points": 2,
    "matched": [
     "dugnad"
@@ -904,25 +985,6 @@
    "points": 2,
    "matched": [
     "gull "
-   ]
-  },
-  {
-   "title": "Steen Olsen om støtten i livets tøffeste periode: – Glad hun orker det",
-   "summary": "Kneproblemene har preget mer enn karrieren til Alexander Steen Olsen (25). Samboeren Øyunn Gustavsen (24) forteller om hverdagen da han hadde det som tøffest.",
-   "url": "https://www.nrk.no/artikkel/steen-olsen-om-stotten-i-livets-toffeste-periode-glad-hun-orker-det-1536100",
-   "image": "https://gfx.nrk.no/TX9he7O0Qcj15ahLlcIU2A-q8NwGy0LjtBKuh8b6YNCQ.jpg",
-   "tags": [
-    "Alpint",
-    "Vintersport",
-    "Idrett"
-   ],
-   "published": "2026-12-18T16:54:39.000Z",
-   "source": "NRK",
-   "region": null,
-   "category": "Samfunn",
-   "points": 2,
-   "matched": [
-    "glad "
    ]
   }
  ]
