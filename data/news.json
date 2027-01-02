@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01T23:43:13.922Z",
+ "generated": "2027-01-02T06:28:25.342Z",
  "mode": "nøkkelord (AI feilet)",
- "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicapojS55uM4bPWLxY2L\"}",
- "scanned": 444,
+ "aiError": "AI HTTP 401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cid7ivXAVBahMw1nyqP7p\"}",
+ "scanned": 445,
  "items": [
   {
    "title": "Redningsaksjon på Voss: Far og sønn reddet ned fra fjellet",
